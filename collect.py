@@ -421,6 +421,8 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         source_exclude = keyword_pattern(source.get("exclude_any", []))
         # Regulators' own notices: exclude_keywords and the noise rules don't apply.
         trusted = bool(source.get("trusted", False))
+        # Broad searches return port and freight news from everywhere.
+        north_america_only = bool(source.get("north_america_only", False))
         new_count = 0
         for entry in parsed.entries:
             title = clean_text(entry.get("title"))
@@ -483,6 +485,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
                     "summary": truncate(summary, summary_chars),
                     "tags": matched_words(highlight_words, text),
                     "_trusted": trusted,
+                    "_na_only": north_america_only,
                 }
             )
         feed_status.append({"source": name, "ok": True, "error": None, "new": new_count})
@@ -500,8 +503,9 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     # ----- drop noise, keeping a list so the page can show what was dropped --
     kept, filtered = [], []
     for s in stories:
+        na_only = s.pop("_na_only")
         safe = s.pop("_trusted") or s["iana"]
-        reason = None if safe else noise.reason(s["title"], s["summary"], s["source"])
+        reason = None if safe else noise.reason(s["title"], s["summary"], s["source"], na_only)
         if reason:
             filtered.append({"title": s["title"], "link": s["link"], "source": s["source"], "reason": reason})
         else:

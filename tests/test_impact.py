@@ -62,6 +62,8 @@ def test_headline_gets_its_impact_category(scorer, title, category):
 
 
 @pytest.mark.parametrize("title", [
+    "US strikes on Havana put Caribbean shipping and Cuban supply chains on alert",
+    "Coast Guard conducts a Multi-Agency Strike Force container inspection",
     "US Forces Strike, Disable Panama-Flagged Cargo Ship in Gulf of Oman",
     "Logistics Property Company closes 431,000-square-foot industrial lease in Oak Forest",
     "CSX unveils 200th anniversary locomotive",
@@ -106,6 +108,10 @@ def test_config_without_impact_block_scores_zero():
     ("3 Trucking Dividend Stocks That Could Benefit From Higher Freight Rates in 2027", "Stock pages"),
     ("Road closures, heavy police presence near WPB Intermodal, West Palm Beach FL", "Police & traffic"),
     ("2 injured in multi-vehicle crash in Brampton", "Police & traffic"),
+    ("Body found at the Intermodal Station in downtown Milwaukee", "Police & traffic"),
+    ("34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day", "Police & traffic"),
+    ("Officer assists disabled truck on I-88 eastbound, Aurora IL", "Police & traffic"),
+    ("Freight Trucking Market Growth, Share and Trends", "Ads & market reports"),
     ("Road closures disrupt bus routes near intermodal hub, Belle Glade FL", "Police & traffic"),
     ("New EU rules would allow larger trucks on cross-border routes", "Overseas"),
     ("Port congestion seen to ease after launch of Parañaque Container Exchange", "Overseas"),
@@ -147,3 +153,26 @@ def test_overseas_outlet_counts_as_overseas(noise):
     title = "New terminal operator named"
     assert noise.reason(title, "", outlet="RailFreight.com") == "Overseas"
     assert noise.reason(title, "") is None
+
+
+# ---------- broad searches must show a North American angle ----------
+
+@pytest.mark.parametrize("title, outlet", [
+    ("Ctg Port yard occupancy reaches 80%, congestion threatens vessel surcharges", "The Business Standard"),
+    ("Essar Ports signs 30-year deal to build cargo terminal at Kandla", "CNBC TV18"),
+    ("Protesters call off Chattogram Port strike", "New Age BD"),
+    ("Agencies review port congestion, cargo handling rules", "Manila Standard"),
+])
+def test_broad_search_drops_stories_with_no_north_american_angle(noise, title, outlet):
+    assert noise.reason(title, "", outlet, north_america_only=True) == "No North American angle"
+
+
+@pytest.mark.parametrize("title, outlet", [
+    ("US, China again agree to extend tariff, port fee truce to July 2027", "BigGo Finance"),
+    ("12-week Trigon strike at Prince Rupert port ends", "Anywhere News"),
+    ("Punjabi Truckers Face Hardship After California CDL Crackdown", "India Currents"),
+    ("$13M cargo theft case reveals how crews targeted trucks", "FreightWaves"),
+    ("Senator warns of rail and port strikes in 2027 as cabinet gains new powers", "Western Standard"),
+])
+def test_broad_search_keeps_north_american_stories(noise, title, outlet):
+    assert noise.reason(title, "", outlet, north_america_only=True) is None

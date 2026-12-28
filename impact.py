@@ -101,14 +101,21 @@ class NoiseFilter:
         self.places = words_pattern(overseas.get("places"))
         self.outlets = {o.lower() for o in overseas.get("outlets") or []}
         self.keep_if = words_pattern(overseas.get("keep_if"))
+        self.home_outlets = {o.lower() for o in overseas.get("north_american_outlets") or []}
 
-    def reason(self, title: str, summary: str, outlet: str = "") -> str | None:
+    def reason(self, title: str, summary: str, outlet: str = "", north_america_only: bool = False) -> str | None:
+        """north_america_only: the story came from a broad search, so it must
+        name something North American or come from a North American outlet."""
         # Headline only: a summary can mention a crash or a stock price in passing.
         for r in self.rules:
             if _found(r["pattern"], title) and not _found(r["unless"], title):
                 return r["name"]
         text = f"{title} {summary}"
         overseas = _found(self.places, text) or outlet.lower() in self.outlets
-        if overseas and not _found(self.keep_if, text):
+        if _found(self.keep_if, text):
+            return None
+        if overseas:
             return "Overseas"
+        if north_america_only and outlet.lower() not in self.home_outlets:
+            return "No North American angle"
         return None

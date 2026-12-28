@@ -82,3 +82,11 @@ def test_source_exclude_any_drops_its_own_boilerplate(run):
 
 def test_page_gets_member_groups_for_its_filter(run):
     assert run([(RATES, "")])["member_groups"] == [g["name"] for g in CONFIG["member_groups"]]
+
+
+def test_north_america_only_source_filters_unplaced_stories(run):
+    title = "Port yard occupancy reaches 80%, congestion threatens surcharges"
+    assert titles(run([(title, "")])) == [title]
+    out = run([(title, "")], north_america_only=True)
+    assert titles(out) == []
+    assert out["filtered"][0]["reason"] == "No North American angle"

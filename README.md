@@ -14,7 +14,9 @@ with its own page, so the original stays as the team knows it. What differs:
   Customs through the Federal Register.
 - **Less noise.** Stock pages, police and traffic reports, ads, and overseas
   stories with no North American angle are dropped. The page lists them under
-  **Filtered out**. Edit `noise` and `overseas` in `feeds.yaml`.
+  **Filtered out**. The broad searches are marked `north_america_only: true`, so
+  they keep only stories that name a North American place, company or agency, or
+  come from a listed North American outlet. Edit `noise` and `overseas` in `feeds.yaml`.
 - **Stories without a summary are no longer pushed to the bottom.**
 
 Everything below applies to both versions.
