@@ -51,7 +51,7 @@ by 9:30     Team ticks 5–8 stories, marks a lead, adds notes
 ## Set it up (about 10 minutes)
 
 1. **Create the repository.** On GitHub, click **New repository**. Name it
-   `Intermodal-News-Feed-2.0`, make it **Public**, and click **Create repository**.
+   `Intermodal-News-Feed-v2`, make it **Public**, and click **Create repository**.
    Public repositories get Actions and Pages for free, and this one only ever
    holds public headlines. If you can, create it under an IANA organization
    rather than a personal account, so it isn't tied to one person.
@@ -70,7 +70,7 @@ by 9:30     Team ticks 5–8 stories, marks a lead, adds notes
    permissions**, then **Save**.
 5. **Run it once.** Open the **Actions** tab, enable workflows if GitHub asks,
    click **Collect stories**, then **Run workflow**. It takes about a minute.
-6. **Open the review page** at `https://<your-account>.github.io/Intermodal-News-Feed-2.0/`.
+6. **Open the review page** at `https://<your-account>.github.io/Intermodal-News-Feed-v2/`.
    Bookmark it and share the link with whoever picks stories.
 
 From then on it runs on its own every 3 hours on weekdays. GitHub often starts scheduled jobs late, sometimes by hours, so the frequent runs make sure the page is fresh by morning. The page header shows when it last updated.
