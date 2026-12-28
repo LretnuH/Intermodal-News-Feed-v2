@@ -22,6 +22,13 @@ with its own page, so the original stays as the team knows it. What differs:
   where it can still be picked.
 - **A blocked source keeps its stories.** If Google News or another source can't
   be read, the page keeps what it last supplied (`data/last_good.json`).
+- **Source authority.** Each story shows the highest tier among the outlets that
+  ran it (Official, Trade press, Major news, Local & general, Republisher, or
+  Not rated), and the page can filter by tier. Edit `outlet_tiers` in
+  `feeds.yaml`. It doesn't change the default order.
+- **Sort by** member impact (default), most covered, newest or reader interest.
+  "Most covered" counts only Official, Trade press and Major news outlets, so
+  copies of a press release don't inflate it. The sort applies within each section.
 - **Stories without a summary are no longer pushed to the bottom.**
 
 Everything below applies to both versions.
@@ -144,6 +151,7 @@ clone it and paste in the new HTML.
   story.
 - `data/seen.json` remembers every story link for 30 days, so a story appears as
   "new" only once. `data/runs.json` logs each run.
+- `outlets.py` puts each outlet in a source authority tier.
 - `impact.py` scores member impact and decides what is noise. Run its tests with
   `python -m pytest tests`.
 - `site/index.html` is the review page. It reads `site/candidates.json`, which

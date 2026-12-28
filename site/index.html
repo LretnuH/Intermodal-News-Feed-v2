@@ -37,6 +37,9 @@
   .switch input:checked + .track { background: var(--navy); }
   .switch input:checked + .track::after { left: 18px; }
   .switch input:focus-visible + .track { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .sort { white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-size: 14px; }
+  .tag.tier { background: #fff; border: 1px solid var(--navy); color: var(--navy); font-weight: 600; }
+  .tag.tier.low { border-color: var(--line); color: var(--muted); font-weight: 400; }
   .tag.outside { background: #f1e9f7; color: #5a2d82; font-weight: 600; }
   .toolbar .count { color: var(--muted); font-size: 13px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 10px; }
@@ -105,6 +108,13 @@
     <select id="group" aria-label="Filter by who is affected"><option value="">All member groups</option></select>
     <select id="topic" aria-label="Filter by topic"><option value="">All topics</option></select>
     <select id="source" aria-label="Filter by source"><option value="">All sources</option></select>
+    <select id="tier" aria-label="Filter by source authority"><option value="">Any source authority</option></select>
+    <label class="sort">Sort by <select id="sort">
+      <option value="impact">Member impact</option>
+      <option value="covered">Most covered</option>
+      <option value="newest">Newest</option>
+      <option value="interest">Reader interest</option>
+    </select></label>
     <label class="switch"><input id="na-only" type="checkbox" role="switch" checked><span class="track" aria-hidden="true"></span>North America only</label>
     <span class="count" id="count"></span>
   </div>
@@ -180,6 +190,25 @@
   try { $('na-only').checked = localStorage.getItem(NA_KEY) !== 'off'; } catch (e) {}
   // A picked story stays in view, so nothing is copied that can't be seen.
   const inScope = s => !naOnly() || !s.outside_na || !!state.picks[s.id];
+  // ---- sort order (remembered in this browser) ----
+  // data.stories arrives in member-impact order, which also settles ties.
+  const SORT_KEY = 'iana-brief-impact-sort';
+  const newest = (a, b) => (b.published || b.first_seen).localeCompare(a.published || a.first_seen);
+  const SORTS = {
+    impact: () => 0,
+    covered: (a, b) => (b.coverage || 0) - (a.coverage || 0),
+    newest,
+    interest: (a, b) => (b.topic_score || 0) - (a.topic_score || 0),
+  };
+  try { const saved = localStorage.getItem(SORT_KEY); if (saved in SORTS) $('sort').value = saved; } catch (e) {}
+  // ---- source authority: 0 is the highest tier; unlisted outlets come last ----
+  const tierRank = s => { const i = (data.outlet_tiers || []).findIndex(t => t.name === s.tier); return i < 0 ? Infinity : i; };
+  const tierTag = s => {
+    const via = s.tier && s.tier_from !== s.source ? ` (${s.tier_from.replace(/ – .*/, '')})` : '';
+    const counts = (data.outlet_tiers || []).some(t => t.name === s.tier && t.counts);
+    return el('span', { class: 'tag tier' + (counts ? '' : ' low'), text: (s.tier || 'Not rated') + via,
+      title: s.tier ? 'Source authority' : 'This outlet isn\u2019t in a tier yet. Add it under outlet_tiers in feeds.yaml.' });
+  };
   const safeHref = u => /^https?:\/\//i.test(u || '') ? u : '#';
   const when = iso => {
     if (!iso) return 'date not given';
@@ -205,7 +234,10 @@
     const tags = [...impactTags, ...affectsTags, ...topicTags, ...s.tags.map(t => el('span', { class: 'tag', text: t }))];
     (s.iana || []).slice().reverse().forEach(m => tags.unshift(el('span', { class: 'tag iana', text: m === 'IANA' ? 'Mentions IANA' : m })));
     if (s.outside_na) tags.unshift(el('span', { class: 'tag outside', text: s.outside_na }));
-    if (s.also.length) tags.unshift(el('span', { class: 'tag multi', text: `${s.also.length + 1} outlets` }));
+    if (s.also.length) tags.unshift(el('span', { class: 'tag multi', text: `${s.also.length + 1} outlets`
+      + ($('sort').value === 'covered' ? ` \u00b7 ${s.coverage} counted` : ''),
+      title: 'Most covered counts only official, trade press and major news outlets' }));
+    if (data.outlet_tiers) tags.unshift(tierTag(s));
 
     const also = s.also.length
       ? el('div', { class: 'also' }, 'Also covered by: ',
@@ -234,24 +266,27 @@
     const src = $('source').value;
     const topic = $('topic').value;
     const group = $('group').value;
-    const match = s => (!src || s.source === src || s.also.some(a => a.source === src)) &&
+    const tier = $('tier').value;
+    const filtering = q || src || topic || group || tier;
+    const match = s => (tier === '' || tierRank(s) <= Number(tier)) &&
+      (!src || s.source === src || s.also.some(a => a.source === src)) &&
       (!group || (s.affects || []).includes(group)) &&
       (!topic || (topic === '(none)' ? !(s.topics || []).length : (s.topics || []).includes(topic))) &&
       (!q || (s.title + ' ' + s.summary + ' ' + s.tags.join(' ') + ' ' + (s.topics || []).join(' ')).toLowerCase().includes(q));
     const available = data.stories.filter(inScope);
-    const shown = available.filter(match);
+    const shown = available.filter(match).sort(SORTS[$('sort').value]);
     const isIana = s => (s.iana || []).length > 0;
-    const iana = shown.filter(isIana).sort((a, b) => (b.published || b.first_seen).localeCompare(a.published || a.first_seen));
+    const iana = shown.filter(isIana).sort(newest);
     const today = shown.filter(s => !isIana(s) && !s.unlikely && s.batch === 'today');
     const earlier = shown.filter(s => !isIana(s) && !s.unlikely && s.batch !== 'today');
     const unlikely = shown.filter(s => !isIana(s) && s.unlikely);
 
     $('iana').replaceChildren(...(iana.length ? iana.map(card)
-      : [el('div', { class: 'empty', text: q || src || topic || group ? 'No IANA stories match your search.' : 'No stories mention IANA or its staff right now.' })]));
+      : [el('div', { class: 'empty', text: filtering ? 'No IANA stories match your search.' : 'No stories mention IANA or its staff right now.' })]));
     $('iana-h').textContent = `IANA in the news (${iana.length})`;
 
     $('today').replaceChildren(...(today.length ? today.map(card)
-      : [el('div', { class: 'empty', text: q || src || topic || group ? 'No new stories match your search.'
+      : [el('div', { class: 'empty', text: filtering ? 'No new stories match your search.'
           : 'No new stories yet today. If the morning run hasn’t happened, open the repository’s Actions tab, choose “Collect stories” and click “Run workflow.”' })]));
     $('earlier').replaceChildren(...earlier.map(card));
     $('unlikely').replaceChildren(...unlikely.map(card));
@@ -290,6 +325,11 @@
     const topics = (data.topics || []).map(t => [t.name, `${t.name} (${stories.filter(s => (s.topics || []).includes(t.name)).length})`]);
     if (topics.length) topics.push(['(none)', `No topic (${stories.filter(s => !(s.topics || []).length).length})`]);
     fill('topic', 'All topics', topics);
+    // "Trade press or higher" and so on; the last tier's would hide only unrated outlets.
+    const tiers = data.outlet_tiers || [];
+    fill('tier', 'Any source authority', tiers.slice(0, -1).map((t, i) =>
+      [String(i), `${t.name}${i ? ' or higher' : ' only'} (${stories.filter(s => tierRank(s) <= i).length})`]));
+    $('tier').style.display = tiers.length ? '' : 'none';
     $('topic').style.display = topics.length ? '' : 'none';
   }
 
@@ -339,6 +379,11 @@
   $('source').addEventListener('change', render);
   $('topic').addEventListener('change', render);
   $('group').addEventListener('change', render);
+  $('tier').addEventListener('change', render);
+  $('sort').addEventListener('change', () => {
+    try { localStorage.setItem(SORT_KEY, $('sort').value); } catch (e) {}
+    render();
+  });
   $('na-only').addEventListener('change', () => {
     try { localStorage.setItem(NA_KEY, naOnly() ? 'on' : 'off'); } catch (e) {}
     fillFilters(); render();

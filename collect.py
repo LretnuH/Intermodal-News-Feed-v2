@@ -27,6 +27,7 @@ import requests
 import yaml
 
 from impact import NORTH_AMERICA_REASONS, FreightSignal, ImpactScorer, NoiseFilter
+from outlets import OutletTiers
 
 ROOT = Path(__file__).resolve().parent
 EASTERN = ZoneInfo("America/New_York")
@@ -423,6 +424,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     scorer = ImpactScorer(config)
     noise = NoiseFilter(config)
     freight = FreightSignal(config)
+    tiers = OutletTiers(config)
     impact_multiplier = float(settings.get("impact_multiplier", 2))
     exclude_domains = {d.lower().removeprefix("www.") for d in config.get("exclude_domains", [])}
 
@@ -570,8 +572,10 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         home = next((g for g in groups if bool(g["outside_na"]) == bool(s["outside_na"])
                      and similar(tokens, g["_tokens"])), None)
         if home:
-            # The same publisher reached through another search isn't another outlet.
-            if s["source"] != home["source"] and all(a["source"] != s["source"] for a in home["also"]):
+            # The same publisher reached through another search, or listed under
+            # its web address, isn't another outlet.
+            outlet = tiers.key(s["source"], s["link"])
+            if all(tiers.key(o["source"], o["link"]) != outlet for o in [home, *home["also"]]):
                 home["also"].append({"source": s["source"], "link": s["link"], "title": s["title"]})
             home["tags"] = sorted(set(home["tags"]) | set(s["tags"]))
             home["_titles"] += f" {s['title']}"
@@ -595,6 +599,11 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         impact = scorer.score(headlines, summaries)
         g["impact"], g["affects"], g["impact_score"] = impact.categories, impact.groups, impact.score
         g["rank_score"] = impact_multiplier * impact.score + g["topic_score"]
+        # Source authority: a label, a filter and the "Most covered" sort on the
+        # page. It has no part in rank_score.
+        outlets = [(o["source"], o["link"]) for o in [g, *g["also"]]]
+        g["tier"], g["tier_from"] = tiers.best(outlets)
+        g["coverage"] = tiers.coverage(outlets)
         g.pop("key", None)
     groups.sort(
         key=lambda g: (
@@ -631,6 +640,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         "feeds": feed_status,
         "topics": [{"name": t["name"], "weight": t["weight"]} for t in topics if not t["modifier"]],
         "member_groups": [g["name"] for g in scorer.groups],
+        "outlet_tiers": [{"name": n, "counts": n in tiers.counting} for n in tiers.names],
         "stories": groups,
         "filtered": filtered,
     }

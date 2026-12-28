@@ -246,6 +246,210 @@ trade_outlets: [FreightWaves, SupplyChainBrain, trucknews.com, logisticsmgmt.com
   Overdrive, Truckers News, Land Line, Land Line Media, Truck News, FleetOwner, fleetowner.com, DC Velocity, Logistics Management, Western Standard,
   Supply Chain Management Review, FreightWire, The Trucker, TheTrucker.com, CDLLife, Heavy Duty Trucking]
 
+# ---------------------------------------------------------------------------
+# Source authority
+# ---------------------------------------------------------------------------
+# Tiers run from most to least authoritative. The page labels each story with
+# the highest tier among the outlets that ran it, and can filter by tier. This
+# doesn't change the default order. An outlet that isn't listed shows as "Not
+# rated": add it to a tier here. To move an outlet, move its line.
+# Each line is one outlet: its name, then any other names or web addresses it
+# goes by, separated by commas.
+# counts: true means the tier's outlets count toward the "Most covered" sort.
+outlet_tiers:
+  - name: Official
+    counts: true
+    outlets:
+      - Federal Register, federalregister.gov
+      - Surface Transportation Board, STB, stb.gov
+      - Federal Maritime Commission, FMC, fmc.gov
+      - Federal Motor Carrier Safety Administration, FMCSA, fmcsa.dot.gov
+      - Federal Railroad Administration, FRA, railroads.dot.gov
+      - U.S. Department of Transportation, transportation.gov
+      - U.S. Customs and Border Protection, Customs trade news, cbp.gov
+      - U.S. Trade Representative, ustr.gov
+      - U.S. Senate, senate.gov
+      - U.S. House of Representatives, house.gov
+      - Statistics Canada, statcan.gc.ca
+      - Union Pacific, up.com
+      - BNSF Railway, BNSF, bnsf.com
+      - CSX, csx.com
+      - Norfolk Southern, nscorp.com, norfolksouthern.com
+      - CPKC, cpkcr.com
+      - Canadian National, CN, cn.ca
+      - Maersk, maersk.com
+      - MSC, msc.com
+      - APM Terminals, apmterminals.com
+      - Port of Los Angeles, portoflosangeles.org
+      - Port of Long Beach, polb.com
+      - Port Authority of New York and New Jersey, panynj.gov
+      - Georgia Ports Authority, gaports.com
+      - South Carolina Ports, scspa.com
+      - Port of Virginia, portofvirginia.com
+      - Port Houston, porthouston.com
+      - Northwest Seaport Alliance, nwseaportalliance.com
+      - Port of Oakland, portofoakland.com
+      - Intermodal Association of North America, IANA, intermodal.org
+      - Association of American Railroads, aar.org
+      - American Trucking Associations, trucking.org
+      - World Shipping Council, worldshipping.org
+      - SMART Union, smart-union.org
+      - Brotherhood of Locomotive Engineers and Trainmen, blet.org
+
+  - name: Trade press
+    counts: true
+    outlets:
+      - FreightWaves, freightwaves.com
+      - Journal of Commerce, JOC, JOC.com
+      - Progressive Railroading, progressiverailroading.com
+      - Railway Age, railwayage.com
+      - Trains, Trains Magazine, trains.com
+      - Railway Track and Structures, rtands.com
+      - Transport Topics, TT News, ttnews.com
+      - American Journal of Transportation, AJOT, ajot.com
+      - Supply Chain Dive, supplychaindive.com
+      - Trucking Dive, truckingdive.com
+      - SupplyChainBrain, supplychainbrain.com
+      - Supply Chain Management Review, scmr.com
+      - Logistics Management, logisticsmgmt.com
+      - Inbound Logistics, inboundlogistics.com
+      - DC Velocity, dcvelocity.com
+      - Commercial Carrier Journal, ccjdigital.com
+      - Overdrive, Overdrive Magazine, overdriveonline.com
+      - Truckers News, truckersnews.com
+      - Land Line, Land Line Media, landline.media
+      - FleetOwner, fleetowner.com
+      - Heavy Duty Trucking, truckinginfo.com
+      - The Trucker, TheTrucker.com
+      - CDLLife, cdllife.com
+      - Truck News, trucknews.com
+      - Bulk Transporter, bulktransporter.com
+      - The Loadstar, theloadstar.com
+      - Lloyd's List, lloydslist.com
+      - TradeWinds, tradewindsnews.com
+      - Splash247, splash247.com
+      - Seatrade Maritime News, Seatrade Maritime, seatrade-maritime.com
+      - The Maritime Executive, maritime-executive.com
+      - MarineLink, marinelink.com
+      - Marine Log, marinelog.com
+      - Hellenic Shipping News, hellenicshippingnews.com
+      - Safety4Sea, safety4sea.com
+      - Ship & Bunker, shipandbunker.com
+      - Port Technology International, Port Technology, porttechnology.org
+      - WorldCargo News, worldcargonews.com
+      - Container News, container-news.com
+      - Container Management, container-mag.com
+      - Railway Gazette, Railway Gazette International, railwaygazette.com
+      - International Railway Journal, railjournal.com
+      - RailFreight.com
+      - Global Trade Magazine, globaltrademag.com
+      - Argus Media, argusmedia.com
+
+  - name: Major news
+    counts: true
+    outlets:
+      - Reuters, reuters.com
+      - Associated Press, AP News, apnews.com
+      - Bloomberg, Bloomberg.com
+      - The Wall Street Journal, WSJ, wsj.com
+      - Financial Times, ft.com
+      - The New York Times, nytimes.com
+      - The Washington Post, washingtonpost.com
+      - USA Today, usatoday.com
+      - NPR, npr.org
+      - CNBC, cnbc.com
+      - CNN, cnn.com
+      - CBS News, cbsnews.com
+      - NBC News, nbcnews.com
+      - ABC News, abcnews.go.com
+      - Fox Business, foxbusiness.com
+      - Politico, politico.com
+      - Axios, axios.com
+      - The Hill, thehill.com
+      - Forbes, forbes.com
+      - Fortune, fortune.com
+      - Barron's, barrons.com
+      - MarketWatch, marketwatch.com
+      - Business Insider, businessinsider.com
+      - Los Angeles Times, latimes.com
+      - The Globe and Mail, theglobeandmail.com
+      - CBC, CBC News, cbc.ca
+      - BBC, BBC News, bbc.com
+      - The Guardian, theguardian.com
+      - The Economist, economist.com
+
+  - name: Local & general
+    outlets:
+      - The Atlanta Journal-Constitution, ajc.com
+      - Chicago Tribune, chicagotribune.com
+      - Crain's Chicago Business, chicagobusiness.com
+      - The Business Journals, bizjournals.com
+      - BizTimes, biztimes.com
+      - Houston Chronicle, chron.com, houstonchronicle.com
+      - The Detroit News, detroitnews.com
+      - The Sacramento Bee, sacbee.com
+      - Lexington Herald-Leader, kentucky.com
+      - The Post and Courier, postandcourier.com
+      - Long Beach Post, lbpost.com
+      - New Orleans CityBusiness, neworleanscitybusiness.com
+      - Chattanooga Times Free Press, timesfreepress.com
+      - Richmond BizSense, richmondbizsense.com
+      - Willamette Week, wweek.com
+      - Yellowhammer News, yellowhammernews.com
+      - Western Standard, westernstandard.news
+      - CityNews Toronto, toronto.citynews.ca
+      - Mexico Business News, mexicobusiness.news
+      - MEXICONOW, mexico-now.com
+      - Electrek, electrek.co
+      - KIMT, kimt.com
+      - KXLY, kxly.com
+      - KGW, kgw.com
+      - KTBS, ktbs.com
+      - WTMJ, wtmj.com
+      - WSB-TV, wsbtv.com
+      - WBEZ, wbez.org
+      - CBS58, cbs58.com
+      - Rocket City Now, rocketcitynow.com
+      - DVIDS, dvidshub.net
+
+  - name: Republisher
+    outlets:
+      - MSN, msn.com
+      - Yahoo Finance, finance.yahoo.com
+      - Yahoo, Yahoo News, yahoo.com
+      - 'NewsBreak, NewsBreak: Local News & Alerts, newsbreak.com'
+      - PressReader, pressreader.com
+      - Nasdaq, nasdaq.com
+      - TradingView, tradingview.com
+      - TipRanks, tipranks.com
+      - Seeking Alpha, seekingalpha.com
+      - Morningstar, morningstar.com
+      - Simply Wall St, simplywall.st
+      - StreetInsider, StreetInsider.com
+      - MarketScreener, marketscreener.com
+      - Markets Insider, markets.businessinsider.com
+      - 24/7 Wall St., 247wallst.com
+      - Trefis, trefis.com
+      - Kalkine Media, kalkinemedia.com
+      - BigGo Finance, finance.biggo.com
+      - Quantisnow, quantisnow.com
+      - Pulse 2.0, pulse2.com
+      - ad-hoc-news.de
+      - PR Newswire, prnewswire.com
+      - Business Wire, businesswire.com
+      - GlobeNewswire, globenewswire.com
+      - Cision Canada, newswire.ca
+      - EIN Presswire, einpresswire.com
+      - EIN News, einnews.com
+      - openPR, openPR.com
+      - PRLog, prlog.org
+      - Mynewsdesk, mynewsdesk.com
+      - MENAFN, menafn.com
+      - TMCnet, tmcnet.com
+      - IndexBox, indexbox.io
+      - SNS Insider, snsinsider.com
+      - Devdiscourse, devdiscourse.com
+
 # Overseas stories: dropped when the headline or summary names one of these
 # places (or the outlet covers only overseas markets) and nothing in `keep_if`
 # gives it a North American angle. A story that names no place at all is dropped

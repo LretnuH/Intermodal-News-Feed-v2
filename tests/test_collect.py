@@ -158,3 +158,27 @@ def test_two_blocked_runs_in_a_row_still_keep_stories(run, monkeypatch):
 def test_story_a_working_source_no_longer_lists_is_not_kept(run):
     run([(RATES, "")])
     assert titles(run([(MUSEUM, "")])) == [MUSEUM]
+
+
+def _with_publishers(run, tmp_path, monkeypatch, rows):
+    """Like run(), for stories whose feed names each publisher."""
+    real = collect.read_entry
+    names = iter(rows)
+    monkeypatch.setattr(collect, "read_entry", lambda e, s: {**real(e, s), "publisher": next(names)[1]})
+    return run([(title, "") for title, _ in rows])
+
+
+def test_story_carries_its_tier_and_coverage(run, tmp_path, monkeypatch):
+    title = "BNSF opens new intermodal ramp near Chicago"
+    out = _with_publishers(run, tmp_path, monkeypatch,
+                           [(title, "MSN"), (title, "FreightWaves"), (title, "freightwaves.com"), (title, "Reuters")])
+    [story] = out["stories"]
+    assert (story["tier"], story["tier_from"]) == ("Trade press", "FreightWaves")
+    assert story["coverage"] == 2
+    assert len(story["also"]) == 2  # FreightWaves under its web address isn't another outlet
+    assert [t["name"] for t in out["outlet_tiers"]][:2] == ["Official", "Trade press"]
+
+
+def test_authority_does_not_change_the_default_order(run, tmp_path, monkeypatch):
+    out = _with_publishers(run, tmp_path, monkeypatch, [(MUSEUM, "FreightWaves"), (RATES, "MSN")])
+    assert titles(out) == [RATES, MUSEUM]
