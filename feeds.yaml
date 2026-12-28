@@ -232,7 +232,7 @@ overseas:
     turkey, turkish, ankara, armenia, ukraine, ukrainian, russia, russian, sweden, swedish, gothenburg, norway, denmark, finland, lithuania,
     latvia, estonia, trans-caspian, kazakhstan, uzbekistan, china, chinese, tianjin, yantian, xi'an, hong kong,
     shanghai, japan, japanese, south korea, korean, taiwan, vietnam, hanoi, thailand, thai, laos, vientiane, malaysia, singapore,
-    indonesia, indonesian, yogyakarta, philippines, filipino, manila, parañaque, paradip, chennai, visakhapatnam, MoPSW, durban, piraeus, cádiz, cadiz, napier, azerbaijan, somali, india, indian, mumbai, pakistan, bangladesh, sri lanka, australia, australian,
+    indonesia, indonesian, jakarta, yogyakarta, korail, lagos, genoa, kashgar, philippines, filipino, manila, parañaque, paradip, chennai, visakhapatnam, MoPSW, durban, piraeus, cádiz, cadiz, napier, azerbaijan, somali, india, indian, mumbai, pakistan, bangladesh, sri lanka, australia, australian,
     melbourne, sydney, new zealand, africa, african, nigeria, kenya, rwanda, egypt, morocco, israel, saudi, UAE, dubai, qatar,
     brazil, brazilian, logistica, chile, argentina, peru, colombia, asia, asian]
   outlets: [RailFreight.com, Loginfo24, HGV Ireland, MHD Supply Chain, MHD Supply Chain Solutions, Prime Mover Magazine, Vietnam.vn, inforMARE mobile, Table.Briefings]
@@ -401,7 +401,7 @@ sources:
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Google News – port disruptions
-    url: https://news.google.com/rss/search?q=port+%28congestion+OR+strike+OR+closure+OR+backlog+OR+disruption+OR+delays%29+%28%22Los+Angeles%22+OR+%22Long+Beach%22+OR+Oakland+OR+Seattle+OR+Vancouver+OR+Montreal+OR+Halifax+OR+%22New+York%22+OR+Savannah+OR+Charleston+OR+Norfolk+OR+Houston+OR+Baltimore+OR+%22West+Coast%22+OR+%22East+Coast%22+OR+%22Gulf+Coast%22%29+when:2d&hl=en-US&gl=US&ceid=US:en
+    url: https://news.google.com/rss/search?q=port+%28congestion+OR+strike+OR+closure+OR+delays%29+%28%22Los+Angeles%22+OR+%22Long+Beach%22+OR+Savannah+OR+Houston+OR+%22New+York%22+OR+Vancouver+OR+%22West+Coast%22+OR+%22East+Coast%22%29+when:2d&hl=en-US&gl=US&ceid=US:en
     north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
