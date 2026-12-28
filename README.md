@@ -14,9 +14,13 @@ with its own page, so the original stays as the team knows it. What differs:
   Customs through the Federal Register.
 - **Less noise.** Stock pages, police and traffic reports, ads, and overseas
   stories with no North American angle are dropped. The page lists them under
-  **Filtered out**. The broad searches are marked `north_america_only: true`, so
-  they keep only stories that name a North American place, company or agency, or
-  come from a listed North American outlet. Edit `noise` and `overseas` in `feeds.yaml`.
+  **Filtered out**. Every story must name something North American or come from
+  a listed industry publication (`trade_outlets`). Edit `noise` and `overseas`.
+- **"Intermodal" alone isn't enough.** A story with no other sign of freight
+  (`freight_signals`) goes to a collapsed **Probably not intermodal** list,
+  where it can still be picked.
+- **A blocked source keeps its stories.** If Google News or another source can't
+  be read, the page keeps what it last supplied (`data/last_good.json`).
 - **Stories without a summary are no longer pushed to the bottom.**
 
 Everything below applies to both versions.

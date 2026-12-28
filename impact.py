@@ -1,8 +1,9 @@
 """Member-impact scoring and noise filtering for the IANA Daily Brief.
 
 Both are driven by feeds.yaml: `impact`, `impact_context` and `member_groups`
-decide how much a story affects members, and `noise` and `overseas` decide
-which stories are dropped before they reach the review page.
+decide how much a story affects members, `noise` and `overseas` decide which
+stories are dropped before they reach the review page, and `freight_signals`
+and `trade_outlets` decide which are set aside as probably not intermodal.
 """
 
 from __future__ import annotations
@@ -29,6 +30,15 @@ def words_pattern(words: list[str] | None) -> re.Pattern | None:
 
 def _found(pattern: re.Pattern | None, text: str) -> bool:
     return bool(pattern and text and pattern.search(text))
+
+
+def _outlet(name: str) -> str:
+    """An outlet's name without its section ("FreightWaves – Intermodal")."""
+    return name.split(" – ")[0].strip().lower()
+
+
+def _outlets(names: list[str] | None) -> set[str]:
+    return {_outlet(n) for n in names or []}
 
 
 class Impact(NamedTuple):
@@ -99,23 +109,38 @@ class NoiseFilter:
         ]
         overseas = config.get("overseas") or {}
         self.places = words_pattern(overseas.get("places"))
-        self.outlets = {o.lower() for o in overseas.get("outlets") or []}
+        self.outlets = _outlets(overseas.get("outlets"))
         self.keep_if = words_pattern(overseas.get("keep_if"))
-        self.home_outlets = {o.lower() for o in overseas.get("north_american_outlets") or []}
+        self.home_outlets = _outlets(config.get("trade_outlets"))
 
     def reason(self, title: str, summary: str, outlet: str = "", north_america_only: bool = False) -> str | None:
-        """north_america_only: the story came from a broad search, so it must
-        name something North American or come from a North American outlet."""
+        """north_america_only: the story must name something North American or
+        come from one of the trade_outlets."""
         # Headline only: a summary can mention a crash or a stock price in passing.
         for r in self.rules:
             if _found(r["pattern"], title) and not _found(r["unless"], title):
                 return r["name"]
         text = f"{title} {summary}"
-        overseas = _found(self.places, text) or outlet.lower() in self.outlets
+        overseas = _found(self.places, text) or _outlet(outlet) in self.outlets
         if _found(self.keep_if, text):
             return None
         if overseas:
             return "Overseas"
-        if north_america_only and outlet.lower() not in self.home_outlets:
+        if north_america_only and _outlet(outlet) not in self.home_outlets:
             return "No North American angle"
         return None
+
+
+class FreightSignal:
+    """Whether a story shows a sign of being about freight beyond the word
+    "intermodal", which also turns up in street names, bus and train stations,
+    and links to other stories on the same page."""
+
+    def __init__(self, config: dict):
+        self.words = words_pattern(config.get("freight_signals"))
+        self.outlets = _outlets(config.get("trade_outlets"))
+
+    def present(self, title: str, summary: str, outlet: str = "") -> bool:
+        if self.words is None:
+            return True
+        return _outlet(outlet) in self.outlets or _found(self.words, f"{title} {summary}")

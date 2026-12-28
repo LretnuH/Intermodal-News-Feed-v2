@@ -26,7 +26,7 @@ import feedparser
 import requests
 import yaml
 
-from impact import ImpactScorer, NoiseFilter
+from impact import FreightSignal, ImpactScorer, NoiseFilter
 
 ROOT = Path(__file__).resolve().parent
 EASTERN = ZoneInfo("America/New_York")
@@ -381,6 +381,34 @@ def fetch_feed(source: dict, fixtures: Path | None):
         return None, f"{type(exc).__name__}: {exc}"[:120]
 
 
+def read_entry(entry, source: dict) -> dict | None:
+    """One feed entry as {title, link, summary, publisher, published}, or None
+    if it has no headline or link."""
+    title = clean_text(entry.get("title"))
+    link = unwrap_link(entry.get("link") or "")
+    if not title or not link:
+        return None
+    content = entry.get("content") or [{}]
+    summary = clean_text(
+        entry.get("summary") or entry.get("description") or content[0].get("value")
+    )
+
+    # Aggregators such as Google News name the real publisher in <source>,
+    # add " - Publisher" to the headline, and repeat the headline as the summary.
+    src = entry.get("source")
+    publisher = clean_text(src.get("title")) if isinstance(src, dict) else ""
+    publisher = publisher or clean_text(entry.get("news_source"))
+    publisher = re.sub(r" on MSN$", "", publisher)
+    if not publisher and source.get("name_from_link"):
+        publisher = urlparse(link).netloc.lower().removeprefix("www.")
+    if publisher and title.endswith(f" - {publisher}"):
+        title = title[: -(len(publisher) + 3)].rstrip()
+    if summary and (summary.startswith(title) or summary == publisher):
+        summary = ""
+    return {"title": title, "link": link, "summary": summary, "publisher": publisher,
+            "published": iso(entry_date(entry))}
+
+
 # ---------- main -------------------------------------------------------------
 
 def run(now: datetime, fixtures: Path | None) -> dict:
@@ -394,6 +422,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     topics = load_topics(config)
     scorer = ImpactScorer(config)
     noise = NoiseFilter(config)
+    freight = FreightSignal(config)
     impact_multiplier = float(settings.get("impact_multiplier", 2))
     exclude_domains = {d.lower().removeprefix("www.") for d in config.get("exclude_domains", [])}
 
@@ -401,6 +430,9 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     data_dir.mkdir(exist_ok=True)
     seen = load_json(data_dir / "seen.json", {})
     runs = load_json(data_dir / "runs.json", [])
+    # What each source supplied last time, used when a source can't be read.
+    last_good = load_json(data_dir / "last_good.json", {})
+    supplied: dict[str, list[dict]] = {}
 
     run_stamp = iso(now)
     feed_status = []
@@ -413,41 +445,25 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         name = source["name"]
         parsed, error = fetch_feed(source, fixtures)
         if error:
-            feed_status.append({"source": name, "ok": False, "error": error, "new": 0})
-            print(f"  ✗ {name}: {error}")
-            continue
+            print(f"  ✗ {name}: {error}; using {len(last_good.get(name, []))} earlier stories")
+            items = last_good.get(name, [])
+        else:
+            items = [item for entry in parsed.entries if (item := read_entry(entry, source))]
+        supplied[name] = []
 
         require = keyword_pattern(source.get("require_any", []))
         source_exclude = keyword_pattern(source.get("exclude_any", []))
         # Regulators' own notices: exclude_keywords and the noise rules don't apply.
         trusted = bool(source.get("trusted", False))
-        # Broad searches return port and freight news from everywhere.
-        north_america_only = bool(source.get("north_america_only", False))
+        # Searches return freight news from everywhere, so every source needs a
+        # North American angle unless it says north_america_only: false.
+        north_america_only = bool(source.get("north_america_only", True))
         new_count = 0
-        for entry in parsed.entries:
-            title = clean_text(entry.get("title"))
-            link = unwrap_link(entry.get("link") or "")
-            if not title or not link:
-                continue
-            content = entry.get("content") or [{}]
-            summary = clean_text(
-                entry.get("summary") or entry.get("description") or content[0].get("value")
-            )
-
-            # Aggregators such as Google News name the real publisher in <source>,
-            # add " - Publisher" to the headline, and repeat the headline as the summary.
-            src = entry.get("source")
-            publisher = clean_text(src.get("title")) if isinstance(src, dict) else ""
-            publisher = publisher or clean_text(entry.get("news_source"))
-            publisher = re.sub(r" on MSN$", "", publisher)
-            if not publisher and source.get("name_from_link"):
-                publisher = urlparse(link).netloc.lower().removeprefix("www.")
-            if publisher and title.endswith(f" - {publisher}"):
-                title = title[: -(len(publisher) + 3)].rstrip()
-            if summary and (summary.startswith(title) or summary == publisher):
-                summary = ""
+        kept_count = 0
+        for item in items:
+            title, link, summary = item["title"], item["link"], item["summary"]
             text = f"{title} {summary}"
-            published = entry_date(entry)
+            published = parse_iso(item["published"])
 
             if published and now - published > max_age:
                 continue
@@ -460,6 +476,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
             if require and not require.search(text):
                 continue
 
+            supplied[name].append(item)
             key = normalize_url(link)
             if key in added:  # the same link from two searches
                 continue
@@ -473,14 +490,15 @@ def run(now: datetime, fixtures: Path | None) -> dict:
             if now - first_seen > keep:
                 continue
 
+            kept_count += 1
             stories.append(
                 {
                     "id": hashlib.sha1(key.encode()).hexdigest()[:12],
                     "key": key,
                     "title": title,
                     "link": link,
-                    "source": publisher or name,
-                    "published": iso(published),
+                    "source": item["publisher"] or name,
+                    "published": item["published"],
                     "first_seen": record["first_seen"],
                     "summary": truncate(summary, summary_chars),
                     "tags": matched_words(highlight_words, text),
@@ -488,8 +506,10 @@ def run(now: datetime, fixtures: Path | None) -> dict:
                     "_na_only": north_america_only,
                 }
             )
-        feed_status.append({"source": name, "ok": True, "error": None, "new": new_count})
-        print(f"  ✓ {name}: {len(parsed.entries)} items, {new_count} new")
+        feed_status.append({"source": name, "ok": not error, "error": error, "new": new_count,
+                            "kept": kept_count if error else 0})
+        if not error:
+            print(f"  ✓ {name}: {len(items)} items, {new_count} new")
 
     # ----- summaries for stories whose feed had none ------------------------
     matcher = IanaMatcher(config)
@@ -504,11 +524,13 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     kept, filtered = [], []
     for s in stories:
         na_only = s.pop("_na_only")
-        safe = s.pop("_trusted") or s["iana"]
+        safe = bool(s.pop("_trusted") or s["iana"])
         reason = None if safe else noise.reason(s["title"], s["summary"], s["source"], na_only)
         if reason:
             filtered.append({"title": s["title"], "link": s["link"], "source": s["source"], "reason": reason})
         else:
+            # Set aside, not dropped: the page lists these separately.
+            s["unlikely"] = not (safe or freight.present(s["title"], s["summary"], s["source"]))
             kept.append(s)
     stories = kept
     print(f"  Filtered out as noise: {len(filtered)}")
@@ -550,6 +572,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
             home["_titles"] += f" {s['title']}"
             home["_summaries"] += f" {s['summary']}"
             home["iana"] = list(dict.fromkeys(home["iana"] + s["iana"]))
+            home["unlikely"] = home["unlikely"] and s["unlikely"]
             if s["batch"] == "today":
                 home["batch"] = "today"
             if not home["summary"] and s["summary"]:
@@ -583,6 +606,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     # ----- save state --------------------------------------------------------
     seen = {k: v for k, v in seen.items() if now - parse_iso(v["first_seen"]) <= timedelta(days=30)}
     (data_dir / "seen.json").write_text(json.dumps(seen, indent=1, sort_keys=True), encoding="utf-8")
+    (data_dir / "last_good.json").write_text(json.dumps(supplied, indent=1, ensure_ascii=False), encoding="utf-8")
     runs.append(
         {
             "at": run_stamp,

@@ -222,9 +222,35 @@ noise:
   - name: Ads & market reports
     keywords: [global forecast, market forecast, market growth, market size, container supplier, leading intermodal container manufacture, demonstrates freight engineering]
 
+# "Intermodal" by itself isn't enough: it matches street names, bus and train
+# stations, and links to other stories on a page. A story whose headline and
+# summary have none of these words goes to "Probably not intermodal" at the
+# bottom of the page, unless it comes from one of the trade_outlets. It can
+# still be picked from there.
+freight_signals: [freight, freight rail, rail freight, rail, railroad, railway, railcar, rail-served, locomotive, train crew, trucking, truckload, trucker, truck driver, truck,
+  semi truck, motor carrier, ocean carrier, carrier, drayage, chassis, container, containerization, port, seaport, marine terminal,
+  container terminal, terminal operator, vessel, containership, shipper, shipping line, shipping cost, container shipping, cargo, logistics, supply chain, 3PL, warehouse, warehousing,
+  transload, reefer, TRU, transport refrigeration, haulage, import, importer, export, exporter, tariff, customs broker, fuel surcharge, demurrage, detention, ingate, gate fee,
+  peak season surcharge, TEU, TOFC, COFC, ISO tank, CDL, ELD, FMCSA, STB, FMC, FRA, CBP, surface transportation board, dockworker, longshore, ILA, ILWU,
+  intermodal volume, intermodal rate, intermodal service, intermodal network, intermodal demand, intermodal market, intermodal traffic, intermodal ramp, intermodal freight,
+  intermodal container, intermodal trailer, intermodal unit, intermodal yard, intermodal system, intermodal marketing, domestic intermodal, intermodal sets, intermodal leads, intermodal hub, industrial park, inland transportation, train speed, trade truce, trade deal,
+  class i, union pacific, norfolk southern, UP-NS, UP and NS, NS, BNSF, CSX, CPKC, canadian pacific, canadian national, short line, schneider, hub group, j.b. hunt, jb hunt, knight-swift, werner,
+  landstar, c.h. robinson, xpo, TRAC intermodal, flexi-van, DCLI, triton, maersk, hapag-lloyd, cma cgm, MSC, evergreen marine, yang ming, POLB, panama canal,
+  seaport alliance, diesel average, diesel price, border crossing, trade gateway]
+
+# Industry publications. Their stories don't need a freight word, and count as
+# North American even when they name no place.
+trade_outlets: [FreightWaves, SupplyChainBrain, trucknews.com, logisticsmgmt.com, rtands.com, Railway Track and Structures, Inbound Logistics, inboundlogistics.com, supplychainbrain.com, thetrucker.com, ttnews.com, ccjdigital.com, truckingdive.com, supplychaindive.com, joc.com, freightwaves.com, progressiverailroading.com,
+   Journal of Commerce, JOC, Progressive Railroading, Railway Age, Trains, Trains Magazine, trains.com, railwayage.com,
+  American Journal of Transportation, ajot.com, Supply Chain Dive, Trucking Dive, Transport Topics, Commercial Carrier Journal, Overdrive Magazine,
+  Overdrive, Truckers News, Land Line, Land Line Media, Truck News, FleetOwner, fleetowner.com, DC Velocity, Logistics Management, Western Standard,
+  Supply Chain Management Review, FreightWire, The Trucker, TheTrucker.com, CDLLife, Heavy Duty Trucking]
+
 # Overseas stories: dropped when the headline or summary names one of these
 # places (or the outlet covers only overseas markets) and nothing in `keep_if`
-# gives it a North American angle.
+# gives it a North American angle. A story that names no place at all is dropped
+# too, unless it comes from one of the trade_outlets. To let a source skip that
+# second check, add north_america_only: false to it.
 overseas:
   places: [EU, european, europe, brussels, UK, U.K., britain, british, england, scotland, wales, ireland, irish, germany, german, france,
     french, italy, italian, spain, spanish, madrid, barcelona, portugal, belgium, antwerp, netherlands, dutch, rotterdam, austria,
@@ -236,16 +262,18 @@ overseas:
     melbourne, sydney, new zealand, africa, african, nigeria, kenya, rwanda, egypt, morocco, israel, saudi, UAE, dubai, qatar,
     brazil, brazilian, logistica, chile, argentina, peru, colombia, asia, asian]
   outlets: [RailFreight.com, Loginfo24, HGV Ireland, MHD Supply Chain, MHD Supply Chain Solutions, Prime Mover Magazine, Vietnam.vn, inforMARE mobile, Table.Briefings]
-  # Stories from these count as North American even when they name no place.
-  north_american_outlets: [FreightWaves, Journal of Commerce, JOC, Progressive Railroading, Railway Age, Trains, Trains Magazine, trains.com, railwayage.com,
-    American Journal of Transportation, ajot.com, Supply Chain Dive, Trucking Dive, Transport Topics, Commercial Carrier Journal, Overdrive Magazine,
-    Overdrive, Truckers News, Land Line, Land Line Media, Truck News, FleetOwner, fleetowner.com, DC Velocity, Logistics Management, Western Standard,
-    Supply Chain Management Review, FreightWire, The Trucker, TheTrucker.com, CDLLife, Heavy Duty Trucking]
   keep_if: [US, U.S., USA, united states, america, american, north america, north american, canada, canadian, mexico, mexican, tariff,
     trade deal, transpacific, trans-pacific, red sea, suez, panama canal, hormuz, strait of hormuz, global container, los angeles, long beach, oakland, seattle, tacoma,
     vancouver, prince rupert, montreal, halifax, toronto, new york, new jersey, savannah, charleston, norfolk, houston, baltimore, west coast, east coast, gulf coast,
     philadelphia, miami, new orleans, chicago, memphis, dallas, laredo, texas, california, class i, union pacific, norfolk southern,
-    BNSF, CSX, CPKC, STB, FMC, FMCSA, FRA, CBP]
+    BNSF, CSX, CPKC, CN, canadian pacific, STB, FMC, FMCSA, FRA, CBP, EPA, AAR, USDOT, USDA, democrat, republican, domestic intermodal, railroad, short line, trucking, truckload, trucker, truck driver, drayage, tender rejection, railcar, san pedro, CDL, ELD, DOJ, DHS, IRS, EIA, IANA, LA,
+    NS, UP-NS, UP and NS, UP–NS, PANY/NJ, PennDOT, port newark, seaport alliance, POLB, shippers conditions, great lakes, lake superior,
+    alabama, alaska, arizona, arkansas, colorado, connecticut, delaware, florida, georgia, idaho, illinois, indiana, iowa, kansas, kentucky, louisiana, maine,
+    maryland, massachusetts, michigan, minnesota, mississippi, missouri, montana, nebraska, nevada, new hampshire, new mexico, north carolina, north dakota, ohio,
+    oklahoma, oregon, pennsylvania, rhode island, south carolina, south dakota, tennessee, utah, vermont, virginia, washington, wisconsin, wyoming,
+    alberta, british columbia, manitoba, ontario, quebec, saskatchewan, nova scotia, atlanta, columbus, cincinnati, detroit, st. louis, kansas city, denver, salt lake city,
+    spokane, milwaukee, louisville, nashville, huntsville, jacksonville, tampa, orlando, phoenix, inland empire, el paso, southern california, socal, silicon valley, midwest,
+    schneider, hub group, j.b. hunt, jb hunt, knight-swift, werner, landstar, c.h. robinson, xpo, old dominion, TRAC intermodal, flexi-van, DCLI, teamsters, ILA, ILWU]
 
 # Reader-interest topics, built from Real Magnet link-label clicks on past
 # issues (Dec 2026; see "Link label topic scoring.xlsx"). Each story is labeled
@@ -368,56 +396,45 @@ sources:
     require_any: [intermodal, rail, railroad, railway, freight]
 
   # Searches for the highest-weight topics and the subjects that affect members
-  # most. They're broad, so each keeps only stories that mention freight, and
-  # north_america_only: true drops any that show no North American angle.
+  # most. They're broad, so each keeps only stories that mention freight.
   - name: Google News – cross-border
     url: https://news.google.com/rss/search?q=%22cross-border%22+%28freight+OR+trucking+OR+rail%29+%28Mexico+OR+Canada%29+when:2d&hl=en-US&gl=US&ceid=US:en
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Bing News – cross-border
     url: https://www.bing.com/news/search?q=cross-border+freight+Mexico+Canada&format=rss
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Google News – tariffs
     url: https://news.google.com/rss/search?q=tariffs+%28freight+OR+trucking+OR+ports+OR+%22supply+chain%22+OR+importers%29+when:2d&hl=en-US&gl=US&ceid=US:en
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Bing News – tariffs
     url: https://www.bing.com/news/search?q=tariffs+freight+imports&format=rss
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Google News – trucking rules
     url: https://news.google.com/rss/search?q=%28FMCSA+OR+%22non-domiciled%22+OR+%22hours+of+service%22+OR+%22English+proficiency%22%29+%28trucking+OR+truckers+OR+carriers%29+when:2d&hl=en-US&gl=US&ceid=US:en
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Bing News – trucking rules
     url: https://www.bing.com/news/search?q=FMCSA+trucking+rule&format=rss
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Google News – port disruptions
     url: https://news.google.com/rss/search?q=port+%28congestion+OR+strike+OR+closure+OR+delays%29+%28%22Los+Angeles%22+OR+%22Long+Beach%22+OR+Savannah+OR+Houston+OR+%22New+York%22+OR+Vancouver+OR+%22West+Coast%22+OR+%22East+Coast%22%29+when:2d&hl=en-US&gl=US&ceid=US:en
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Bing News – port disruptions
     url: https://www.bing.com/news/search?q=port+congestion+container+terminal&format=rss
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Google News – labor
     url: https://news.google.com/rss/search?q=%28ILA+OR+ILWU+OR+Teamsters+OR+%22rail+unions%22+OR+dockworkers%29+%28port+OR+rail+OR+freight+OR+trucking%29+%28contract+OR+strike+OR+agreement%29+when:3d&hl=en-US&gl=US&ceid=US:en
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   - name: Bing News – labor
     url: https://www.bing.com/news/search?q=dockworkers+rail+union+contract&format=rss
-    north_america_only: true
     require_any: [freight, shipping, shipper, port, trucking, truck, trucker, rail, railroad, intermodal, container, supply chain, logistics, cargo, customs broker, drayage, warehouse]
 
   # Regulators. The Federal Register publishes every rule, proposed rule and

@@ -116,6 +116,12 @@
     <div id="earlier"></div>
   </details>
 
+  <details class="earlier" id="unlikely-wrap">
+    <summary><h2 id="unlikely-h">Probably not intermodal</h2></summary>
+    <p class="meta">These mention nothing about freight beyond the word &ldquo;intermodal.&rdquo; Tick one here if it belongs in the brief.</p>
+    <div id="unlikely"></div>
+  </details>
+
   <details class="earlier" id="filtered-wrap">
     <summary><h2 id="filtered-h">Filtered out</h2></summary>
     <p class="meta">Dropped as noise. If a good story shows up here, adjust the noise or overseas lists in feeds.yaml.</p>
@@ -219,8 +225,9 @@
     const shown = data.stories.filter(match);
     const isIana = s => (s.iana || []).length > 0;
     const iana = shown.filter(isIana).sort((a, b) => (b.published || b.first_seen).localeCompare(a.published || a.first_seen));
-    const today = shown.filter(s => !isIana(s) && s.batch === 'today');
-    const earlier = shown.filter(s => !isIana(s) && s.batch !== 'today');
+    const today = shown.filter(s => !isIana(s) && !s.unlikely && s.batch === 'today');
+    const earlier = shown.filter(s => !isIana(s) && !s.unlikely && s.batch !== 'today');
+    const unlikely = shown.filter(s => !isIana(s) && s.unlikely);
 
     $('iana').replaceChildren(...(iana.length ? iana.map(card)
       : [el('div', { class: 'empty', text: q || src || topic || group ? 'No IANA stories match your search.' : 'No stories mention IANA or its staff right now.' })]));
@@ -230,6 +237,9 @@
       : [el('div', { class: 'empty', text: q || src || topic || group ? 'No new stories match your search.'
           : 'No new stories yet today. If the morning run hasn’t happened, open the repository’s Actions tab, choose “Collect stories” and click “Run workflow.”' })]));
     $('earlier').replaceChildren(...earlier.map(card));
+    $('unlikely').replaceChildren(...unlikely.map(card));
+    $('unlikely-h').textContent = `Probably not intermodal (${unlikely.length})`;
+    $('unlikely-wrap').style.display = unlikely.length ? '' : 'none';
     $('today-h').textContent = data.new_since ? `New since ${data.new_since} (${today.length})` : `New today (${today.length})`;
     $('earlier-h').textContent = `Earlier this week (${earlier.length})`;
     $('earlier-wrap').style.display = earlier.length ? '' : 'none';
@@ -301,7 +311,7 @@
       const status = [`Updated ${fmtDay.format(gen)}, ${fmtTime.format(gen).toLowerCase()} ET · ${ok} of ${d.feeds.length} feeds read`];
       $('status').replaceChildren(status[0], bad.length
         ? el('span', {}, ' · ', el('details', {}, el('summary', { text: `${bad.length} failed` }),
-            el('ul', {}, bad.map(f => el('li', { text: `${f.source}: ${f.error}` })))))
+            el('ul', {}, bad.map(f => el('li', { text: `${f.source}: ${f.error}${f.kept ? ` (showing ${f.kept} earlier stories)` : ''}` })))))
         : '');
       const sources = [...new Set(d.stories.flatMap(s => [s.source, ...s.also.map(a => a.source)]))].sort();
       sources.forEach(s => $('source').append(el('option', { value: s, text: s })));

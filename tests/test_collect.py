@@ -1,6 +1,6 @@
 """Runs the whole collector on small feeds written for each test."""
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -84,9 +84,58 @@ def test_page_gets_member_groups_for_its_filter(run):
     assert run([(RATES, "")])["member_groups"] == [g["name"] for g in CONFIG["member_groups"]]
 
 
-def test_north_america_only_source_filters_unplaced_stories(run):
+KNIFE = "Kitchen knife found in restroom trash can, Louisville Kentucky"
+
+
+def test_every_source_needs_a_north_american_angle_unless_it_opts_out(run):
     title = "Port yard occupancy reaches 80%, congestion threatens surcharges"
-    assert titles(run([(title, "")])) == [title]
-    out = run([(title, "")], north_america_only=True)
+    out = run([(title, "")])
     assert titles(out) == []
     assert out["filtered"][0]["reason"] == "No North American angle"
+    assert titles(run([(title, "")], north_america_only=False)) == [title]
+
+
+def test_story_without_a_freight_signal_is_set_aside_not_dropped(run):
+    out = run([(KNIFE, "A business near Intermodal Drive in the US."), (RATES, "")])
+    assert {s["title"]: s["unlikely"] for s in out["stories"]} == {KNIFE: True, RATES: False}
+
+
+def test_trusted_and_iana_stories_are_never_set_aside(run):
+    assert run([("Fees for Licensing Services", "")], trusted=True)["stories"][0]["unlikely"] is False
+    assert run([("Intermodal Association of North America names board", "")])["stories"][0]["unlikely"] is False
+
+
+def test_group_with_one_freight_story_is_not_set_aside(run):
+    out = run([("Kentucky Louisville riverfront yard expansion approved", ""),
+               ("Kentucky Louisville riverfront rail yard expansion approved", "")])
+    assert [s["unlikely"] for s in out["stories"]] == [False]
+
+
+# ---------- a blocked source keeps its earlier stories ----------
+
+def test_blocked_source_keeps_its_earlier_stories(run, monkeypatch):
+    run([(RATES, "")])
+    monkeypatch.setattr(collect, "fetch_feed", lambda source, fixtures: (None, "HTTP 503"))
+    out = run([])
+    assert titles(out) == [RATES]
+    assert out["feeds"][0]["ok"] is False
+    assert out["feeds"][0]["kept"] == 1
+
+
+def test_kept_stories_still_expire(run, monkeypatch):
+    run([(RATES, "")])
+    monkeypatch.setattr(collect, "fetch_feed", lambda source, fixtures: (None, "HTTP 503"))
+    monkeypatch.setattr(sys.modules[__name__], "NOW", NOW + timedelta(days=6))
+    assert titles(run([])) == []
+
+
+def test_two_blocked_runs_in_a_row_still_keep_stories(run, monkeypatch):
+    run([(RATES, "")])
+    monkeypatch.setattr(collect, "fetch_feed", lambda source, fixtures: (None, "HTTP 503"))
+    run([])
+    assert titles(run([])) == [RATES]
+
+
+def test_story_a_working_source_no_longer_lists_is_not_kept(run):
+    run([(RATES, "")])
+    assert titles(run([(MUSEUM, "")])) == [MUSEUM]

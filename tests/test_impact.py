@@ -8,7 +8,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from impact import ImpactScorer, NoiseFilter, words_pattern  # noqa: E402
+from impact import FreightSignal, ImpactScorer, NoiseFilter, words_pattern  # noqa: E402
 
 CONFIG = yaml.safe_load((ROOT / "feeds.yaml").read_text(encoding="utf-8"))
 
@@ -176,3 +176,64 @@ def test_broad_search_drops_stories_with_no_north_american_angle(noise, title, o
 ])
 def test_broad_search_keeps_north_american_stories(noise, title, outlet):
     assert noise.reason(title, "", outlet, north_america_only=True) is None
+
+
+# ---------- "intermodal" alone isn't enough ----------
+
+@pytest.fixture(scope="module")
+def signal():
+    return FreightSignal(CONFIG)
+
+
+@pytest.mark.parametrize("title, summary", [
+    ("Kitchen knife found in restroom trash can, Louisville KY",
+     "Officers responded to a business near Intermodal Drive."),
+    ("WTMJ Conversations: Barry Levenson, Founder of the National Mustard Museum",
+     "The museum houses the largest collection of mustard and related memorabilia"),
+    ("Christmas tree collection begins today", ""),
+    ("Gov.-elect David Crowley lists record as he leaves Milwaukee County executive post",
+     "34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day"),
+    ("Spokane Giving Machines not on pace to match last year's donations",
+     "Spokane Intermodal Center · Spokane, Washington"),
+    ("Intermodal Parking Garage set to become automated", ""),
+])
+def test_intermodal_alone_is_not_a_freight_signal(signal, title, summary):
+    assert not signal.present(title, summary)
+
+
+@pytest.mark.parametrize("title, outlet", [
+    ("Record US West Coast imports test the limits of inland rail networks", ""),
+    ("Intermodal sets another US record in November", "Trains Magazine"),
+    ("Intermodal sets another US record in November", "FreightWaves – Intermodal"),
+    ("Hapag-Lloyd selects TRAC Intermodal in the Denver/Salt Lake City and Oakland markets", ""),
+    ("EMP/UMAX Empty Ingate Suspension: Englewood, TX", ""),
+    ("Schneider touts first-year success of Fast Track", ""),
+    ("Northwest Seaport Alliance resets fuel surcharges from 26 December", ""),
+    ("Feds continue crackdown on non-domiciled CDL holders", ""),
+])
+def test_freight_stories_have_a_signal(signal, title, outlet):
+    assert signal.present(title, "", outlet)
+
+
+def test_without_a_signal_list_everything_passes():
+    assert FreightSignal({}).present("Christmas tree collection begins today", "")
+
+
+def test_section_name_after_a_dash_is_ignored_for_outlets(noise):
+    assert noise.reason("Volumes climb", "", "FreightWaves – Intermodal", north_america_only=True) is None
+
+
+def test_domestic_intermodal_counts_as_north_american(noise):
+    title = "Domestic intermodal rates to rise further despite flat demand forecast"
+    assert noise.reason(title, "", "Some Site", north_america_only=True) is None
+
+
+@pytest.mark.parametrize("title", [
+    "LA Import Surge in December Could Stretch Peak Into Q1",
+    "Cold Chain offers a measured response to UP-NS merger",
+    "NS: Intermodal Network Improvements Coming in January",
+    "How many truckers have failed the English test? More than 36,000, Duffy says",
+    "Shippers Panic as Tender Rejections Jump Before Christmas",
+])
+def test_north_american_freight_terms_count_without_a_place(noise, title):
+    assert noise.reason(title, "", "Some Site", north_america_only=True) is None
