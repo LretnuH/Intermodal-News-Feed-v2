@@ -26,7 +26,7 @@ import feedparser
 import requests
 import yaml
 
-from impact import FreightSignal, ImpactScorer, NoiseFilter
+from impact import NORTH_AMERICA_REASONS, FreightSignal, ImpactScorer, NoiseFilter
 
 ROOT = Path(__file__).resolve().parent
 EASTERN = ZoneInfo("America/New_York")
@@ -526,14 +526,18 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         na_only = s.pop("_na_only")
         safe = bool(s.pop("_trusted") or s["iana"])
         reason = None if safe else noise.reason(s["title"], s["summary"], s["source"], na_only)
-        if reason:
+        # Held back by the North America rule: sent along, and hidden on the page
+        # until someone turns its North America switch off.
+        s["outside_na"] = reason if reason in NORTH_AMERICA_REASONS else None
+        if reason and not s["outside_na"]:
             filtered.append({"title": s["title"], "link": s["link"], "source": s["source"], "reason": reason})
         else:
             # Set aside, not dropped: the page lists these separately.
             s["unlikely"] = not (safe or freight.present(s["title"], s["summary"], s["source"]))
             kept.append(s)
     stories = kept
-    print(f"  Filtered out as noise: {len(filtered)}")
+    print(f"  Filtered out as noise: {len(filtered)}; "
+          f"held back by the North America rule: {sum(bool(s['outside_na']) for s in stories)}")
 
     # ----- which stories count as "today" ------------------------------------
     # "New today" = first seen after the picking time (10 a.m. ET by default)
@@ -563,7 +567,8 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     groups: list[dict] = []
     for s in stories:
         tokens = title_tokens(s["title"])
-        home = next((g for g in groups if similar(tokens, g["_tokens"])), None)
+        home = next((g for g in groups if bool(g["outside_na"]) == bool(s["outside_na"])
+                     and similar(tokens, g["_tokens"])), None)
         if home:
             # The same publisher reached through another search isn't another outlet.
             if s["source"] != home["source"] and all(a["source"] != s["source"] for a in home["also"]):
@@ -610,8 +615,8 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     runs.append(
         {
             "at": run_stamp,
-            "stories": len(groups),
-            "today": sum(g["batch"] == "today" for g in groups),
+            "stories": sum(not g["outside_na"] for g in groups),
+            "today": sum(g["batch"] == "today" and not g["outside_na"] for g in groups),
             "feeds_ok": sum(f["ok"] for f in feed_status),
             "feeds_total": len(feed_status),
         }
@@ -645,8 +650,9 @@ def main() -> int:
     print(f"Collecting stories at {iso(now)}")
     out = run(now, args.fixtures)
     ok = sum(f["ok"] for f in out["feeds"])
-    today = sum(s["batch"] == "today" for s in out["stories"])
-    print(f"Done: {ok}/{len(out['feeds'])} feeds read, {today} new stories today, {len(out['stories'])} on the page.")
+    shown = [s for s in out["stories"] if not s["outside_na"]]
+    today = sum(s["batch"] == "today" for s in shown)
+    print(f"Done: {ok}/{len(out['feeds'])} feeds read, {today} new stories today, {len(shown)} on the page.")
     # Fail the run only if every feed failed, so one bad source never blocks the page.
     return 0 if ok or not out["feeds"] else 1
 

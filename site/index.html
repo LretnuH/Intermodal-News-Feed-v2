@@ -30,6 +30,14 @@
   .toolbar input, .toolbar select { font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; color: var(--ink); }
   .toolbar input { flex: 1 1 100%; }
   .toolbar select { flex: 0 1 190px; min-width: 0; max-width: 100%; }
+  .switch { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; color: var(--ink); font-size: 14px; position: relative; }
+  .toolbar .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; flex: none; padding: 0; }
+  .switch .track { width: 36px; height: 20px; border-radius: 999px; background: #a9afb5; position: relative; transition: background .15s; }
+  .switch .track::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: #fff; transition: left .15s; }
+  .switch input:checked + .track { background: var(--navy); }
+  .switch input:checked + .track::after { left: 18px; }
+  .switch input:focus-visible + .track { outline: 2px solid var(--blue); outline-offset: 2px; }
+  .tag.outside { background: #f1e9f7; color: #5a2d82; font-weight: 600; }
   .toolbar .count { color: var(--muted); font-size: 13px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 10px; }
   details.earlier > summary { cursor: pointer; list-style: none; }
@@ -97,6 +105,7 @@
     <select id="group" aria-label="Filter by who is affected"><option value="">All member groups</option></select>
     <select id="topic" aria-label="Filter by topic"><option value="">All topics</option></select>
     <select id="source" aria-label="Filter by source"><option value="">All sources</option></select>
+    <label class="switch"><input id="na-only" type="checkbox" role="switch" checked><span class="track" aria-hidden="true"></span>North America only</label>
     <span class="count" id="count"></span>
   </div>
 
@@ -165,6 +174,12 @@
     kids.flat(Infinity).forEach(c => c != null && c !== '' && n.append(c));
     return n;
   };
+  // ---- North America switch (remembered in this browser; on unless turned off) ----
+  const NA_KEY = 'iana-brief-impact-na-only';
+  const naOnly = () => $('na-only').checked;
+  try { $('na-only').checked = localStorage.getItem(NA_KEY) !== 'off'; } catch (e) {}
+  // A picked story stays in view, so nothing is copied that can't be seen.
+  const inScope = s => !naOnly() || !s.outside_na || !!state.picks[s.id];
   const safeHref = u => /^https?:\/\//i.test(u || '') ? u : '#';
   const when = iso => {
     if (!iso) return 'date not given';
@@ -189,6 +204,7 @@
     const affectsTags = (s.affects || []).map(t => el('span', { class: 'tag affects', text: 'Affects: ' + t }));
     const tags = [...impactTags, ...affectsTags, ...topicTags, ...s.tags.map(t => el('span', { class: 'tag', text: t }))];
     (s.iana || []).slice().reverse().forEach(m => tags.unshift(el('span', { class: 'tag iana', text: m === 'IANA' ? 'Mentions IANA' : m })));
+    if (s.outside_na) tags.unshift(el('span', { class: 'tag outside', text: s.outside_na }));
     if (s.also.length) tags.unshift(el('span', { class: 'tag multi', text: `${s.also.length + 1} outlets` }));
 
     const also = s.also.length
@@ -222,7 +238,8 @@
       (!group || (s.affects || []).includes(group)) &&
       (!topic || (topic === '(none)' ? !(s.topics || []).length : (s.topics || []).includes(topic))) &&
       (!q || (s.title + ' ' + s.summary + ' ' + s.tags.join(' ') + ' ' + (s.topics || []).join(' ')).toLowerCase().includes(q));
-    const shown = data.stories.filter(match);
+    const available = data.stories.filter(inScope);
+    const shown = available.filter(match);
     const isIana = s => (s.iana || []).length > 0;
     const iana = shown.filter(isIana).sort((a, b) => (b.published || b.first_seen).localeCompare(a.published || a.first_seen));
     const today = shown.filter(s => !isIana(s) && !s.unlikely && s.batch === 'today');
@@ -242,14 +259,38 @@
     $('unlikely-wrap').style.display = unlikely.length ? '' : 'none';
     $('today-h').textContent = data.new_since ? `New since ${data.new_since} (${today.length})` : `New today (${today.length})`;
     $('earlier-h').textContent = `Earlier this week (${earlier.length})`;
+    const dropped = [...data.stories.filter(s => !inScope(s)).map(s => ({ ...s, reason: s.outside_na })), ...(data.filtered || [])];
+    $('filtered-h').textContent = `Filtered out (${dropped.length})`;
+    $('filtered-wrap').style.display = dropped.length ? '' : 'none';
+    $('filtered').replaceChildren(...dropped.map(f => el('li', {},
+      el('a', { href: safeHref(f.link), target: '_blank', rel: 'noopener', text: f.title }), ` (${f.source}) · ${f.reason}`)));
     $('earlier-wrap').style.display = earlier.length ? '' : 'none';
-    $('count').textContent = `${shown.length} of ${data.stories.length} stories`;
+    $('count').textContent = `${shown.length} of ${available.length} stories`;
 
     const ids = Object.keys(state.picks).filter(id => data.stories.some(s => s.id === id));
     const lead = data.stories.find(s => s.id === state.lead);
     $('picked-count').replaceChildren(`${ids.length} picked`,
       el('small', { text: lead ? 'Lead: ' + lead.title : (ids.length ? 'Tip: mark one as the lead' : 'Pick 5–8 stories') }));
     $('copy').disabled = ids.length === 0;
+  }
+
+  // Filter choices and counts for the stories in scope; keeps the current choice.
+  function fillFilters() {
+    const stories = data.stories.filter(inScope);
+    const fill = (id, first, options) => {
+      const now = $(id).value;
+      $(id).replaceChildren(el('option', { value: '', text: first }), ...options.map(([value, text]) => el('option', { value, text })));
+      $(id).value = options.some(([value]) => value === now) ? now : '';
+    };
+    const sources = [...new Set(stories.flatMap(s => [s.source, ...s.also.map(a => a.source)]))].sort();
+    fill('source', 'All sources', sources.map(s => [s, s]));
+    fill('group', 'All member groups', (data.member_groups || []).map(g =>
+      [g, `${g} (${stories.filter(s => (s.affects || []).includes(g)).length})`]));
+    // Topics in feeds.yaml order of weight, with how many stories each has.
+    const topics = (data.topics || []).map(t => [t.name, `${t.name} (${stories.filter(s => (s.topics || []).includes(t.name)).length})`]);
+    if (topics.length) topics.push(['(none)', `No topic (${stories.filter(s => !(s.topics || []).length).length})`]);
+    fill('topic', 'All topics', topics);
+    $('topic').style.display = topics.length ? '' : 'none';
   }
 
   function picksText() {
@@ -298,6 +339,10 @@
   $('source').addEventListener('change', render);
   $('topic').addEventListener('change', render);
   $('group').addEventListener('change', render);
+  $('na-only').addEventListener('change', () => {
+    try { localStorage.setItem(NA_KEY, naOnly() ? 'on' : 'off'); } catch (e) {}
+    fillFilters(); render();
+  });
 
   fetch('candidates.json', { cache: 'no-store' })
     .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
@@ -313,21 +358,7 @@
         ? el('span', {}, ' · ', el('details', {}, el('summary', { text: `${bad.length} failed` }),
             el('ul', {}, bad.map(f => el('li', { text: `${f.source}: ${f.error}${f.kept ? ` (showing ${f.kept} earlier stories)` : ''}` })))))
         : '');
-      const sources = [...new Set(d.stories.flatMap(s => [s.source, ...s.also.map(a => a.source)]))].sort();
-      sources.forEach(s => $('source').append(el('option', { value: s, text: s })));
-      // Topics in feeds.yaml order of weight, with how many stories each has.
-      const count = t => d.stories.filter(s => (s.topics || []).includes(t)).length;
-      (d.topics || []).forEach(t => $('topic').append(el('option', { value: t.name, text: `${t.name} (${count(t.name)})` })));
-      const none = d.stories.filter(s => !(s.topics || []).length).length;
-      if (d.topics && d.topics.length) $('topic').append(el('option', { value: '(none)', text: `No topic (${none})` }));
-      (d.member_groups || []).forEach(g => $('group').append(el('option', { value: g,
-        text: `${g} (${d.stories.filter(s => (s.affects || []).includes(g)).length})` })));
-      const dropped = d.filtered || [];
-      $('filtered-h').textContent = `Filtered out (${dropped.length})`;
-      $('filtered-wrap').style.display = dropped.length ? '' : 'none';
-      $('filtered').replaceChildren(...dropped.map(f => el('li', {},
-        el('a', { href: safeHref(f.link), target: '_blank', rel: 'noopener', text: f.title }), ` (${f.source}) · ${f.reason}`)));
-      if (!(d.topics || []).length) $('topic').style.display = 'none';
+      fillFilters();
       render();
     })
     .catch(err => {

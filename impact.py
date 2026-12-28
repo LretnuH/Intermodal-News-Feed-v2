@@ -95,6 +95,10 @@ class ImpactScorer:
         return Impact(total * multiplier, names, [g["name"] for g in groups])
 
 
+# The reasons that the page's North America switch can turn off.
+NORTH_AMERICA_REASONS = ("Overseas", "No North American angle")
+
+
 class NoiseFilter:
     """Says why a story should be dropped, or None to keep it."""
 

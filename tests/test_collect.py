@@ -38,7 +38,13 @@ def run(tmp_path, monkeypatch):
 
 
 def titles(output):
-    return [s["title"] for s in output["stories"]]
+    """What the page shows with its North America switch on."""
+    return [s["title"] for s in output["stories"] if not s["outside_na"]]
+
+
+def held_back(output):
+    """What switching North America off adds, and why each was held back."""
+    return [(s["title"], s["outside_na"]) for s in output["stories"] if s["outside_na"]]
 
 
 RATES = "Domestic intermodal rates to rise further despite flat demand forecast"
@@ -58,10 +64,23 @@ def test_stories_carry_impact_labels(run):
     assert story["rank_score"] == 2 * story["impact_score"] + story["topic_score"]
 
 
-def test_noise_is_listed_as_filtered_instead_of_shown(run):
+def test_overseas_story_is_held_back_for_the_switch(run):
     out = run([(EU, ""), (RATES, "")])
     assert titles(out) == [RATES]
-    assert [(f["title"], f["reason"]) for f in out["filtered"]] == [(EU, "Overseas")]
+    assert held_back(out) == [(EU, "Overseas")]
+
+
+def test_other_noise_is_filtered_whatever_the_switch_says(run):
+    title = "2 injured in multi-vehicle crash near Melbourne intermodal terminal"
+    out = run([(title, "")])
+    assert out["stories"] == []
+    assert out["filtered"][0]["reason"] == "Police & traffic"
+
+
+def test_held_back_story_never_joins_a_north_american_group(run):
+    out = run([("New rail terminal opens near Chicago yard", ""), ("New rail terminal opens near Hamburg Germany yard", "")])
+    assert titles(out) == ["New rail terminal opens near Chicago yard"]
+    assert len(held_back(out)) == 1
 
 
 def test_story_mentioning_iana_is_never_filtered(run):
@@ -91,7 +110,7 @@ def test_every_source_needs_a_north_american_angle_unless_it_opts_out(run):
     title = "Port yard occupancy reaches 80%, congestion threatens surcharges"
     out = run([(title, "")])
     assert titles(out) == []
-    assert out["filtered"][0]["reason"] == "No North American angle"
+    assert held_back(out) == [(title, "No North American angle")]
     assert titles(run([(title, "")], north_america_only=False)) == [title]
 
 

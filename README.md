@@ -15,7 +15,8 @@ with its own page, so the original stays as the team knows it. What differs:
 - **Less noise.** Stock pages, police and traffic reports, ads, and overseas
   stories with no North American angle are dropped. The page lists them under
   **Filtered out**. Every story must name something North American or come from
-  a listed industry publication (`trade_outlets`). Edit `noise` and `overseas`.
+  a listed industry publication (`trade_outlets`). The page's **North America
+  only** switch, on by default, brings those stories back when turned off. Edit `noise` and `overseas`.
 - **"Intermodal" alone isn't enough.** A story with no other sign of freight
   (`freight_signals`) goes to a collapsed **Probably not intermodal** list,
   where it can still be picked.
