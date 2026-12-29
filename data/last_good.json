@@ -32,7 +32,15 @@
  "Bing News – Class I railroads": [],
  "Bing News – rail freight": [],
  "Bing News – container volumes": [],
- "Bing News – UP and NS merger": [],
+ "Bing News – UP and NS merger": [
+  {
+   "title": "Union Pacific (NYSE:UNP) Pushes Its Mega Rail Merger Past Another Review Step",
+   "link": "https://kalkinemedia.com/us/stocks/industrial/union-pacific-nyseunp-pushes-its-mega-rail-merger-past-another-review-step",
+   "summary": "Union Pacific (NYSE:UNP) moved its proposed Norfolk Southern merger into the next review stage and won approval for a locomotive test.",
+   "publisher": "Kalkine Media",
+   "published": "2026-12-29T11:57:00Z"
+  }
+ ],
  "Bing News – IANA": [],
  "Google News – IANA": [
   {
@@ -45,11 +53,46 @@
  ],
  "Google News – intermodal": [
   {
+   "title": "Death investigation underway after person pronounced dead at Milwaukee Intermodal Station on Christmas",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZTFHa0swTXR4OEgwaDBNdGlGNTB2UjVhYVJ2cnItMHk1UWdxblNIcDVfc1o1NDdta2pzTTBXV01RRU9lNXZVNHZ3TE9SY2NDdmFHZWZwazJkTDBnSWRpbUIxdEc3cnpLMmtic3YtY0haeTVPd3J0M0NRTTgtQ0JKcHVxQWNWWnZCQUpxMTBnUXIzODhvQmJ0cmxOMmduTk8zZkNiOC01emJDZ01ZYjlaeUYyOXhjVFYyUFdYdUVJMDVVSkg0WklOT1IzWG1UUFp4LUJfUWRET2pJWk15Y1hCYmxtYlItTjhlbXE5Qy1VM0ZPanQxbjdPeWV0aWtnRWZmcVNN?oc=5",
+   "summary": "",
+   "publisher": "TMJ4 News",
+   "published": "2026-12-29T17:13:55Z"
+  },
+  {
+   "title": "Rail News - U.S. intermodal, carload traffic climbs in Week 50. For Railroad Career Professionals",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSm5SZThtQnZkb0JBRGhwVHJZY0pSaVVNNEx0X0puczBTQ1hDNnI5SkRnNWlwZ0xXTEp2TkJHNnNGbVVhbmFhcjFjZ01qMG5Kak16bU9STnpjTmwxU0ZMWkhYOWlhN2JxaW9CQUl5Y29IMkQyRjRDbzdEVm1wOUlrSHNkZjBrQ01WTkI3Qld3TG01QTZHdmVsd1l5ZjdfbkxSdzB3OFBGLVdpbk5vMzdPMFhpWi0tZk0tOWpz?oc=5",
+   "summary": "",
+   "publisher": "Progressive Railroading",
+   "published": "2026-12-29T15:34:02Z"
+  },
+  {
+   "title": "Death investigation underway after person pronounced dead at Milwaukee Intermodal Station on Christmas",
+   "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNV1VFTm5GbGplTWlXNEJCTkhIRXg0XzRrSVRyWHlnU2RySDA3ZnNOU3hfMFlySE9UM0xia2xvTHJVVGNSYk15aW05S0M1ckNINHVjMzhnbVBTUVZ2R3VFd1E3S1MxQVNkVnlzSko0bnRGWW12amVvZHlEWDc5OTVPQVp3bnlZV0FiNFBSam5ab2ZaMmNXSncwNFFWNHA3WWZsbjNNNTE2STVEVVAycHk5WGFUbTF3X2s4bG1CMDF5cjFJbjlFTjBTR3hnRWZBTE8xeGlGczNjenF4bDlaRGdneFVfdG1rZkpCX2ozcVlwVlc?oc=5",
+   "summary": "",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-29T17:16:08Z"
+  },
+  {
    "title": "Market Manifest: Einride lines up more funding, West Coast seeing a ‘furious pull-forward’",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNejhWa3JpUUhEQ2RoMG93bnBuMUtPWWlIVEp6UWwtSnczUWxHLWNKWWNsbXRSY2prRDJ1RUVSZ2t4NjBvd1NSVV9ZSHVfTmJ1M2JyT1JWZExvT1phWWRmRFZUNndwNDQxa0R0WEg3aGdnVXhBNThGUXV4YlhpV3U1aTNreDJsRzR4OFBTa3Y4ZXlmMF9TbFlRb1lKVzFEd0wwaVU2bw?oc=5",
    "summary": "",
    "publisher": "FleetOwner",
-   "published": "2026-12-29T13:44:12Z"
+   "published": "2026-12-29T15:36:45Z"
+  },
+  {
+   "title": "Woman Found Dead at Milwaukee Intermodal Station on Christmas, Death Ruled Accidental",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPNU14azFWc3Q5U0lmc0VjZEZRZGlKbjBvNXJMdXRpWk9CTnUzMDk3eTJkUjM5OTJveGdwSGxTTTBDd3hwQW1DYi1IMEdUTmo1bERWMU1mbEZCZUU3RC11SVVkRXpEUHRtVkhDNmFtM0gzcnZmWEhiajZPdUw3M3UtQW16OVF6R1pVVWU4SXlUOEFxYUlYaHhUSmpYaHdiYXpLRkgzV09VNm0zLUtFYUYwUVlUSEo?oc=5",
+   "summary": "",
+   "publisher": "Hoodline",
+   "published": "2026-12-29T19:26:12Z"
+  },
+  {
+   "title": "UniUni Shuts up Shop",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQUN0MC1TYXBZb0s5enRodUR3WnBtTFNlYjFTVVhtNFEtSXVTMy1iOF9ka2pkNWN0NThYNFcyeVlrV0pLVTBYUDZfNHhFMHdCeWpRMWpsV1Q2SUlMdm9TSnpLbmNBTWx0VHpIZjJlY0pYTUtJeXZTblJmZXk1Q0NmNVZQMDB0SDFndE5jekZXRUZxTjc4SEpucW9PZ3V1NnJZ?oc=5",
+   "summary": "",
+   "publisher": "SupplyChainBrain",
+   "published": "2026-12-29T18:08:08Z"
   },
   {
    "title": "Joseph Patrick Cunningham",
@@ -57,6 +100,13 @@
    "summary": "",
    "publisher": "Crowder Funeral Home",
    "published": "2026-12-29T14:41:00Z"
+  },
+  {
+   "title": "Death investigation underway after person pronounced dead at Milwaukee Intermodal Station on Christmas",
+   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOR0N1QXliYTl4LUl0Z2dnd3JmbWl2QjE0a3ZOX1dhOEFoNllrVXBtMG1mYmcxOGR4dG1lcjYtM1U0OW8xWTFDb2RtY3lJS180UWM0TmZLc2JEdGV5RHBPaWNHMkpNSE1FcHZxRHRIejkxbVJPQ1JIUUxtNlZ4c1gwUzgtV29nN0ItaEw4Z1d5bnA3SmZmNC02WHBkbEgwLWZpbS1rV3F6WUJNTFVLRUFFejV4aXA2SmtjdWJ3NjVEV2d0SGNjUXN6YWktckxBVkM1dWM4Q0d6VDZlUEhJZzB1MzBxaUpWbk1uSDA4NVBSWWl1VTlqVmRWcGIxaG1qR1pBWHNSRGRwLUlGVmhE?oc=5",
+   "summary": "",
+   "publisher": "TMJ4 News",
+   "published": "2026-12-29T18:20:15Z"
   },
   {
    "title": "34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day",
@@ -73,13 +123,6 @@
    "published": "2026-12-28T19:44:15Z"
   },
   {
-   "title": "CIRCLE Group: New Order for MILOS TOS at a European Intermodal Terminal",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSW9kU3lfd1RRanNXelQ5QXphT3pBNUgzaFA4NXV3TjdpWk5LdTVWOEdiaG9BSXJ4WU5TSzh3X1Z5WGYyajQ1TFphTVJFWmJIUUhFeUc4cDBiRHFHN0hrcUVEU2xUNWtvNFdwck92M1k5cEkxN3o2QVBMcUlhOWdvcEYyOEE1OGNuTFJBaTlwQ3Rrd0k0RDlPSkotUmJNNmtaV0hRdHpyX1JzNzVMNWVzVg?oc=5",
-   "summary": "",
-   "publisher": "The Maritime Executive",
-   "published": "2026-12-27T15:53:00Z"
-  },
-  {
    "title": "Explore !!7 𝙋𝙧𝙚𝙢𝙞𝙪𝙢 𝙄𝙋𝙏𝙑 Options for Modern Homes",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRV9DNEZBcmpqQWNoOWJnN2VZUmQ2Q29EUzVoZGZYblhIYW5Wa0dhLUE0bGpOUThoTlBOck1XV1RkVE9EZFdpWFBZcjc1RzV3b21CcGtPNGkwVUxyb1M2elpIbThJeHhqbUlVVm4zRjdaMUJlYjZwTy1BZE1ZTEo3MXRTdXJmdHpjdHZmOVF5RkJYSTdHZFlaVHVBTVZJR0l1NzRoWg?oc=5",
    "summary": "",
@@ -94,11 +137,11 @@
    "published": "2026-12-29T10:07:12Z"
   },
   {
-   "title": "Beijing-Pinggu logistics hub opens north rail yard, capacity up to 13M tonnes",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44d1N3elBxcWFrbmxqcXVKMkYzdVJYNGhuSkp1cEVORWdBeEpOQlFfNXl5cGRPcWViVEVJY3JKSW5nRUhSaWR0TlZONk5iUXlvSi1abjl0Wk94UERqTk1PckIwZHE0bmdRR3c?oc=5",
+   "title": "A Blueprint for Client-Architect Collaboration for Warehouse Sustainability",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUFN5aVFlNXIwYmxZa2dSTDBOaHFLck1IdkQwNWhLMkRrSktsLURBLWdkNjRyMU5wZGtGeWNsVEFOZ1VqcDhUS0huZmk1LTV3MFdod3V4VXRFSnBrMnQxLUJjdHBXUFFaWFhFSE44SC1RekUwSkcwUUE1OHBTMmNIdnVSWktRNEd6V3E4MnotZUZkUWhyejlfOEY5bHZjU2pIalh5S1ZVVnh4eGRmSjQtWUFZNC1HZzlIMmx2ajNLSE9nc1ZJenNBR3YtMXpNU0JYcXJnYg?oc=5",
    "summary": "",
-   "publisher": "China.org.cn",
-   "published": "2026-12-29T02:13:33Z"
+   "publisher": "SupplyChainBrain",
+   "published": "2026-12-29T08:06:00Z"
   },
   {
    "title": "2027 Rate Outlook: The rules have changed",
@@ -106,6 +149,34 @@
    "summary": "",
    "publisher": "Logistics Management",
    "published": "2026-12-27T21:12:38Z"
+  },
+  {
+   "title": "President Tinubu’s Intermodal Transport Plan",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZkJkRC1GR2JVX2ZxSURoUmdwUnVfUjVfYU12NkRNRTQ2bnl1SV8tMlFUR1lYZ3BwTmRPdkFXUUo0QTZCUjJLUklnckk5T1hJOVZjNEQ1eDF3Mjd1MjJVbmVTdlVjZG5rYWptR3hEWG0tQUJxNERDV21pTDY3Y0Y2TW1CM3FmRm9WSnFrNWE0Zm1acTZFSkJkb2x5SDVibVZGa0NlYg?oc=5",
+   "summary": "",
+   "publisher": "Nigerian NewsDirect",
+   "published": "2026-12-29T15:32:36Z"
+  },
+  {
+   "title": "Beijing-Pinggu logistics hub opens north rail yard, capacity up to 13M tonnes",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE44d1N3elBxcWFrbmxqcXVKMkYzdVJYNGhuSkp1cEVORWdBeEpOQlFfNXl5cGRPcWViVEVJY3JKSW5nRUhSaWR0TlZONk5iUXlvSi1abjl0Wk94UERqTk1PckIwZHE0bmdRR3c?oc=5",
+   "summary": "",
+   "publisher": "China.org.cn",
+   "published": "2026-12-29T02:13:33Z"
+  },
+  {
+   "title": "Can AI Live Up to Its Promises for Supply Chains in 2027?",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQcXdRdXUyTW9HVDNrb1NmUDlLRmpCQjNmSE1tWHdYaE1vMTk4a1JOanNQZkJIbWNKTVRaMU5vZzhTLS1ROGt6SzBFMDAyTkp3VGd4WXQ2NUFmTkZCYWdWclY4dGY2ZUpXWmtfTUhCekxjR3BCZDhuY0wyaVYtQTU4M1lKUm1sMjRwSjhDdGR1T2VmRjRXOC1wLW9CakxYM1M0dnd2ak5EdzhfdkNpSkhvMW5tWTZLVm9OQ1NPZGk2VGpkRE0ySHQydktRYUV2ak9ndThUaVBBUmE?oc=5",
+   "summary": "",
+   "publisher": "SupplyChainBrain",
+   "published": "2026-12-28T09:33:14Z"
+  },
+  {
+   "title": "China Completes U.S. Trade Barrier Probes, Holds Back Findings",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdTFMTTRzb01ncmtUN2pic0NZUk1BUVdnRDgwd2QzRm9fbFlDUVMtWGI1dDNWYjV4TVU4S0M1ZnVQLURfS0prWTliOUFzMkJZei1Ra2hReGZSUkVVQ2tkSEFpOEZhZUpmZk0xcnh2RnpPVXZ6bExSNWFjMzJCcEQ2akg3WUFiS0hMQ09EOXp3cWdLR0g4a1NqbGF6RzVobjZtZmtFMkFUdllDUnRKTlpDMWxTRTlySWplMTdsT21kRHYyckhLcEd2Vy02Rnp3dWY1UWtDaUFGV0Vjc18w?oc=5",
+   "summary": "",
+   "publisher": "SupplyChainBrain",
+   "published": "2026-12-28T08:43:00Z"
   },
   {
    "title": "US Trade Policy Set to Reshape Shipping Outlook in Early 2027",
@@ -122,25 +193,11 @@
    "published": "2026-12-29T09:01:37Z"
   },
   {
-   "title": "Swiss Post delivered 23 million Christmas parcels",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUp4TVdCR2QteXFmMVBHbXZnUHBTaDNmakxIQlBDTVkweW1iQk5QZ0RFSzAzcFF6Zk1rN2dNaXBIUFNNNXdRdkptTDFteGVBLWVKalhNYXQ4RTB2VkY4Z1lIeFEzZFF0bFhsaWJSdzVMYzBIUkdOeVBOSlFlMmdKdFRRbnZwelpsT1JLdEpIQQ?oc=5",
+   "title": "Hutchison Ports YANTIAN surpasses 17 million TEUs for the first time",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXczUURmb08wUkFheEhRWG5LdzJZY3hXWWxGa1Y1aUhrczN2bG5sM3JVaXNKaXE4YzFUSGxPVU54aDVwVUVoTWROWjZDMEM2elhJSlBsSEkwakMzcEVGMEtXaC00WFNQbUM1SFJ3N2ZVU2IyNFJ4WXFGQklJRTN2dXVzdEtNdGNXUmEyN29BWUs0MExrSXNoMXNDa2c?oc=5",
    "summary": "",
-   "publisher": "Loginfo24",
-   "published": "2026-12-29T12:16:48Z"
-  },
-  {
-   "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDdBVXJ3Q0FTV3h6VE9DWkZyazV1bTlZbElrbkZfalBsaXV6eUVQSGctaWx4ZzJTN2F4N2FyR0FPTWdteG1veWY3SXZIdUphdFFxclI1OW1hY3ZmWmMzZVZLazdFLUY4Zk9FdENCV29RbEtpYW1zZk9YX09takVZLWhObklCQTBrbzlsZlJvM2xZb2NuODFhdE9EYmc?oc=5",
-   "summary": "",
-   "publisher": "American Journal of Transportation",
-   "published": "2026-12-28T14:56:00Z"
-  },
-  {
-   "title": "Zacks Industry Outlook Highlights Covenant, ArcBest and Forward",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelRmVXdsYXIwTUZlRlBWdmxBQTMtUlNJcXVjWjJCd0ZkZHpMRFpNZEdEa3dIb0xJNllqSjhKYmdjWndCX0VQRU9TdnFzblEzb1R5a1BKOFB6dHVnamhzZmZQY01HSnpGRmkzc3lfLUtPenBvRTRDSmQxVVdjS280UTl0U0FUMVVrVi1HeUNrSjFIM25IWEFRWE5SVnZpTGtYUjNMajd0N1pZdElVSDJsSWZIX0FjT2VUNVE?oc=5",
-   "summary": "",
-   "publisher": "TradingView",
-   "published": "2026-12-28T06:12:00Z"
+   "publisher": "Container News",
+   "published": "2026-12-28T08:00:42Z"
   },
   {
    "title": "Schneider National to participate in Baird Global Industrial Conference",
@@ -150,25 +207,11 @@
    "published": "2026-12-28T17:20:59Z"
   },
   {
-   "title": "CSX Corp. Schedules Fourth Quarter 2026 Earnings Release and Conference Call",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQci1rZ0hzNk8zR0toNXltcEtXOWtQODUzbFVDYlRCNFczX0p0MjI3MV84STFhSmd2VjBsSU90c0hHTXFOVGZ5VVZKQmRNZ2J6a2lfTVhaTnF4QmNPbEJMUG02MlIzbUY0OXVVMFBZU25oMmc0SHZscWJPb01EYXlBT1NQYUM5Qi1KZllyaVUtZmZTUWdSdW5fUDlZdVNCV2ZoNFhGOVdDcW5JRURXaGc?oc=5",
-   "summary": "",
-   "publisher": "Quiver Quantitative",
-   "published": "2026-12-28T21:12:00Z"
-  },
-  {
    "title": "Pramono: Integrated Transit Fare System Built on Fairness",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSEQwSDNqZXA3WmIyZnBaa3B6cGFfOFJNS0NpV1ZYbnNjMmcyNXZxbDItaDNKWlRoeHNlSFpCU29IaEl0MW0xLUxfWjRfLXNua0FFLV9iU2ZtRkxtMzFfYzFYVHB2RUhvXzVvSnIweV8yTUJiSzVxZEhQUTNRcndmZ2FUNUgxaEk2S1RTU09ybFl3N1lUZ3BXQ3VPT09nb1k?oc=5",
    "summary": "",
    "publisher": "Beritajakarta.id",
    "published": "2026-12-29T06:45:00Z"
-  },
-  {
-   "title": "Hutchison Ports YANTIAN surpasses 17 million TEUs for the first time",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMXczUURmb08wUkFheEhRWG5LdzJZY3hXWWxGa1Y1aUhrczN2bG5sM3JVaXNKaXE4YzFUSGxPVU54aDVwVUVoTWROWjZDMEM2elhJSlBsSEkwakMzcEVGMEtXaC00WFNQbUM1SFJ3N2ZVU2IyNFJ4WXFGQklJRTN2dXVzdEtNdGNXUmEyN29BWUs0MExrSXNoMXNDa2c?oc=5",
-   "summary": "",
-   "publisher": "Container News",
-   "published": "2026-12-28T08:00:42Z"
   },
   {
    "title": "Evergreen Marine CEO Handover: Lin Wen-Kuei to Take Over February 1, Wu Guanghui to Retire",
@@ -178,27 +221,6 @@
    "published": "2026-12-28T13:05:00Z"
   },
   {
-   "title": "Circle Purchases 2,807 Treasury Shares for Euro 50,275 Between Dec. 21 and Dec. 23, 2026",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZVZ6dzAyYXo0SjhUckVTdEhBZ3FSRHpFNXEwRFpwcFZaY2dHTzN6c1lKb0RVdHZNWHYxZU5ObzJzWGNOOFpTMEw0WmQwcnJoenAzWGN4X2x6eVZOSk14WFRsOHFHcjdNWEM0WVVQZy00WVVhTWU5RS12YVhGRndHWmhRNktUc2pLVUZ6TGN5bEo2RUhFYkVIRFZ1RFhFLUxkbEVHR1hpWXU5Y3JjSGd2SHdlYzAxRzcyN3BhaG94cVZhLWVZWGR1U1ltM3otMGpP?oc=5",
-   "summary": "",
-   "publisher": "TipRanks",
-   "published": "2026-12-28T17:54:35Z"
-  },
-  {
-   "title": "Jakarta Integrated Transport Fares 2027 Guide, Explore the Fare Scheme Here",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZESjg3em9ickFrVXhRVHZLUUVyRVdNOVFUVWNIb0h0YzVqMXdNRGZ2X05wd2phNnRPUi01SGM0dTI5d0hyS1ZHaTJBbHNITHh0em5GR2lNZFpIYkdjSjlyQWlNMDZRM2dKSWd6QVhqb1A4OWJENWpsaU5XOUxsLUtIMEt0Q2d2ZjAtM29xcmpQQXk2VzRrN080MTQ5VTlwYkN4N0k1cXczYl9kLVpZ?oc=5",
-   "summary": "",
-   "publisher": "Jakarta Smart City",
-   "published": "2026-12-29T05:34:50Z"
-  },
-  {
-   "title": "More work for for veteran ferry Barfleur",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYk9CMDdOdXV4Q0huZkh3Z0NUV2tHUGZianRKYlZDODNVdnZ6b1hSdGlYLVIwMkFST0ZlUUk2T1BONlRGVG5zdGlncUVXYXBhTEdrTXB2RzBKZTdiTmg1dEdjZ0hQSUkyZ1dwZFdMSFZxTWgyS2c5R1kyaVRCY1BmLUJmSk5xd3c?oc=5",
-   "summary": "",
-   "publisher": "Ships Monthly",
-   "published": "2026-12-28T20:34:54Z"
-  },
-  {
    "title": "Transportation infrastructure connecting within the Mekong-Lancang Cooperation \"flow\".",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcEtoanJJcnpyN3puUTFkbVRJNUhjVjJEbDhWVDJiU0hmdG1leU1Zclg1LS1oWHgyTHhJLU0wNnRrUm54Tl9mNXdxMS1DMFQybGdQUzkwZXJxdkM2SXZwTmdxaHFyYkViYU9wOXdIUEszNXFOZ1BtMU8zM1pKZXBrVEZpNFA3ZXQ2R2o5eGFqVmFzTWpjdWc1YU53?oc=5",
    "summary": "",
@@ -206,11 +228,32 @@
    "published": "2026-12-28T08:37:05Z"
   },
   {
+   "title": "Chile bids to revive rail-truck logistics route to Vaca Muerta",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTUt5MHNqZ3dlSmJhM3V2RFJiTUc4UHNHYU5KdGhPeUFOaUZ6WjdyMWdOY2J2enpwekRpS2tJUWljUEdQdzFRdHRIYzBGTlNJdGNzTTVxMkZoYjIxbmVZWTFOSEtYakRoanNQSGJKQy1EbTI0VGVwOW90bi1zZkhmTWF0NWN5SF9PQnNManJfbXhueHlqMkdWaGx4WHl6dw?oc=5",
+   "summary": "",
+   "publisher": "BNamericas",
+   "published": "2026-12-29T17:57:02Z"
+  },
+  {
    "title": "Keeping the world moving: road transport’s year of resilience",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeGFPOF84YU1jTmJPY250WHRVa3RBM0VQNTRFOXQ4NGtGcmh6RUJaWUpnZHN2aWRIU2ZHWnhzTmg1eGJaYjdNZF9yLWFJUkJFRTY3U1ZkZndMNnF1UGV1RzlDWmNFSW9FbEtYWEVUb3NVQ0JJbFJmSFM2cVh0QWpxenZ4TjBjUVJVV2ZrTzdreTRFYnRjSjhFLUVrOTY?oc=5",
    "summary": "",
    "publisher": "IRU | World Road Transport Organisation",
    "published": "2026-12-29T07:51:59Z"
+  },
+  {
+   "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWVmMk4yS2NyQ2Nab0NvZXBwVk12Q19KM0lTSHB5SVZSenA5Z2FqQ0Y5MkFLa18wRVpsbXBwSnl2RlN5b1hlczdfblJTaWJCZmplcEZ1RW1PYUVuQVd0MUFYUHdIUk9QNVlPZmdmaGVTUDhMWGd0Qjd2cDZBVU1Sbkp5dWJ6M1hrX0hUUHpCN1V0T0FvdGdKVXg1QjdteFlPR215TWtKdzQ3M25Gb0xwZFRDclpxMEx0aHFsNm95V3BUM3p0dnRZLThCNWU?oc=5",
+   "summary": "",
+   "publisher": "FreightWaves",
+   "published": "2026-12-29T13:00:00Z"
+  },
+  {
+   "title": "These 3 Freight Dividend Stocks Have More Than 70 Combined Years of Consecutive Dividend Growth",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakxPOURkNWJjM1JPWWh0b1Z4elRwT3VLc0NhQUZycVdNN2lWcm5hZzQxbWJJRkg2WVZHWmJSOVVxOV9xOUREcjdteHFybTZ1cDJKcEdwNGc3WDFLeEQtUWV4eTRJLTZHblN1TXg2YXZJNmFDeGM4Qy1NQWdJUGhmS084b0NuOFJwaWZCU2ZiMDFFT2p4ZFgwZ3U3YUdzSGhPcGswczh2a0hCdzlSSGtZck9QN3dtTzVybEtPdVZUQkpoYXJTa3hSNEp4QVAxbUVva1VhOG5n?oc=5",
+   "summary": "",
+   "publisher": "24/7 Wall St.",
+   "published": "2026-12-29T16:17:00Z"
   },
   {
    "title": "Wisconsin 3PL’s Mexico revenue surges 837% on manufacturing boom",
@@ -227,11 +270,25 @@
    "published": "2026-12-28T19:37:27Z"
   },
   {
-   "title": "Trainsmission targets commercial battery deployment",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYU42YXVXZGpONGU4ZHRXcV9aZmU0aDRac2FuM2NjUklhbVFTLURWZ3dueURCNl9CaS1PTHVHYXdDQlhkN0hhZi1LcURUdV9lVlA0UVhueVYxSXdQWTVuU1ZLVkxLeUpDWGdlaTFoQ190Mnd0R2tFQ00wM1l6QTZfS1Y4V19pUDAwRVFzQndOS1pvYVdIYXB4cE15bVJ4SkpZa3JnaHlB?oc=5",
+   "title": "Major chip-gear makers facing revenue risks from tighter US curbs on China",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSDdBVXJ3Q0FTV3h6VE9DWkZyazV1bTlZbElrbkZfalBsaXV6eUVQSGctaWx4ZzJTN2F4N2FyR0FPTWdteG1veWY3SXZIdUphdFFxclI1OW1hY3ZmWmMzZVZLazdFLUY4Zk9FdENCV29RbEtpYW1zZk9YX09takVZLWhObklCQTBrbzlsZlJvM2xZb2NuODFhdE9EYmc?oc=5",
    "summary": "",
-   "publisher": "RailFreight.com",
-   "published": "2026-12-29T09:12:24Z"
+   "publisher": "American Journal of Transportation",
+   "published": "2026-12-28T14:56:00Z"
+  },
+  {
+   "title": "Tradepoint Atlantic releases latest construction update video on Sparrows Point Container Terminal",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQmEydktqZHpoWGlzemtWV0FaN0JiODAweFJwVHN5UDBIbzBWU2E0TmxiX3EybnpaTVUyVEU2bnhDVklBREdqWkFSY215Zzk0QUpEbE5xbEswTm9oYWVvN0Rua0xaeGJrdm13MU9LZ3ltaUFEcnBVYWg3X0VIX0NaOGo1bGJOZGZjYmpLMEhkVi1DT0xqS3FlWlMxVHJRTGM3U1Z6aVRoOUtvdnNOcXdURUE3eXVwRElYR0hTLXRR?oc=5",
+   "summary": "",
+   "publisher": "American Journal of Transportation",
+   "published": "2026-12-28T15:49:00Z"
+  },
+  {
+   "title": "Zacks Industry Outlook Highlights Covenant, ArcBest and Forward",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQelRmVXdsYXIwTUZlRlBWdmxBQTMtUlNJcXVjWjJCd0ZkZHpMRFpNZEdEa3dIb0xJNllqSjhKYmdjWndCX0VQRU9TdnFzblEzb1R5a1BKOFB6dHVnamhzZmZQY01HSnpGRmkzc3lfLUtPenBvRTRDSmQxVVdjS280UTl0U0FUMVVrVi1HeUNrSjFIM25IWEFRWE5SVnZpTGtYUjNMajd0N1pZdElVSDJsSWZIX0FjT2VUNVE?oc=5",
+   "summary": "",
+   "publisher": "TradingView",
+   "published": "2026-12-28T06:12:00Z"
   },
   {
    "title": "Amazon shifts trucks to Rail Cargo Group's accompanied combined transport on the Brenner corridor",
@@ -246,6 +303,13 @@
    "summary": "",
    "publisher": "The Manila Times",
    "published": "2026-12-28T21:18:04Z"
+  },
+  {
+   "title": "Swiss Post delivered 23 million Christmas parcels",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPYUp4TVdCR2QteXFmMVBHbXZnUHBTaDNmakxIQlBDTVkweW1iQk5QZ0RFSzAzcFF6Zk1rN2dNaXBIUFNNNXdRdkptTDFteGVBLWVKalhNYXQ4RTB2VkY4Z1lIeFEzZFF0bFhsaWJSdzVMYzBIUkdOeVBOSlFlMmdKdFRRbnZwelpsT1JLdEpIQQ?oc=5",
+   "summary": "",
+   "publisher": "Loginfo24",
+   "published": "2026-12-29T12:16:48Z"
   },
   {
    "title": "ELL orders up to 60 Siemens locomotives to bridge gaps in European rail electrification",
@@ -269,11 +333,18 @@
    "published": "2026-12-28T22:44:43Z"
   },
   {
-   "title": "Nigeria’s Transport, Auto Sector In 2026: An Unfinished Journey",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOVhKenA2aXd4ZVphckNpREw4SFdiQVNNR0RxOTRiV3J4RDRJWDlOTTMtVHdyV0ZDLS1hODNzMFB6U0xVbHg0ZW9RNk9FbF8yMFBMRlZWdFF4TFZyQmVYdXc2SkJlY1drUzFOWlp2LUo4bm5XSEdURHBEWjUtcm9jOUdRVURYbEJPVTZMYw?oc=5",
+   "title": "More work for for veteran ferry Barfleur",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYk9CMDdOdXV4Q0huZkh3Z0NUV2tHUGZianRKYlZDODNVdnZ6b1hSdGlYLVIwMkFST0ZlUUk2T1BONlRGVG5zdGlncUVXYXBhTEdrTXB2RzBKZTdiTmg1dEdjZ0hQSUkyZ1dwZFdMSFZxTWgyS2c5R1kyaVRCY1BmLUJmSk5xd3c?oc=5",
    "summary": "",
-   "publisher": "Independent Newspaper Nigeria",
-   "published": "2026-12-29T06:31:35Z"
+   "publisher": "Ships Monthly",
+   "published": "2026-12-28T20:34:54Z"
+  },
+  {
+   "title": "Jakarta Integrated Transport Fares 2027 Guide, Explore the Fare Scheme Here",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSjZESjg3em9ickFrVXhRVHZLUUVyRVdNOVFUVWNIb0h0YzVqMXdNRGZ2X05wd2phNnRPUi01SGM0dTI5d0hyS1ZHaTJBbHNITHh0em5GR2lNZFpIYkdjSjlyQWlNMDZRM2dKSWd6QVhqb1A4OWJENWpsaU5XOUxsLUtIMEt0Q2d2ZjAtM29xcmpQQXk2VzRrN080MTQ5VTlwYkN4N0k1cXczYl9kLVpZ?oc=5",
+   "summary": "",
+   "publisher": "Jakarta Smart City",
+   "published": "2026-12-29T05:34:50Z"
   },
   {
    "title": "2026 Review: Lagos MOT Advances Mobility, Safety, Infrastructure",
@@ -325,6 +396,13 @@
    "summary": "",
    "publisher": "NewsBreak: Local News & Alerts",
    "published": "2026-12-27T02:21:14Z"
+  },
+  {
+   "title": "🚌 Norfolk, VA Transportation Jobs with Multiple Openings",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHpXZEc1ajByZl9EdG94bGlmNFdHYTZ3eHZmUnhkeGQ0NDRQQV9LUjJ4cEFHRnl4QjZhaWg0U2ZOYWNteFVpQUJvQ3pmTnpHd0s0dkpoUlg1eUp6UlIwczFwNnl3c0dVeUV1Y0VPTTQ2MXhJMjVPRjVFU3R3R0lzMzJMOFhFRzdrRlNhdDVtaHFqckJCcUJidm5WVWVvM1BkeUFEU0VGZ2l5bEpWSlA3Y3NNaE1DaF9lX2pNMW43b2tZMFdl?oc=5",
+   "summary": "",
+   "publisher": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-27T05:29:18Z"
   }
  ],
  "Google News – Class I railroads": [
@@ -336,11 +414,11 @@
    "published": "2026-12-29T14:00:23Z"
   },
   {
-   "title": "Rail News - CPKC Holiday Train raises nearly C$2M. For Railroad Career Professionals",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnFoaTBoYi0zWkRuVGpWRHFGLVJSM2JpNERRMjk3SVA4bUdZS1FPZTByU3JyQThJd2VUdncxbHpKWmJ3a1dWQ0NLeVlqVGxfLTNMNWVVdDM0elhjZUhTQ1NHcV9TRTdwXzdBUnF2ajd1WkNjY185Qkp5cWdxTjBZY3VtUjI5NkE0MEtpaUtnbjN2dEtCbzVGT3M5bFBJblBMZERraFNMXzNCa0IwYkRuZy13QjZ6cFk?oc=5",
+   "title": "Shortline railroad consultant Roy Blanchard dies at 88",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWWY5eURHM19tczZjbHZhd09kckQtNVNOTzk0UWI3QTB5VVJDdVJ0N2JNUjVWdnQ3SXl2U2VnSm5JVGhadmJQeGNfcFlLUzBWNTJ1MlE0OTNJR1JGT1NtQW1fNVFHQ2pTTDNScXhZMGU3czkxdjlWQkxZd3E5czZOUjFDdVFRQ2hoUkdycm9ZWVU3UkJOQm5FYUhsRERyMmJvVWlBTUN4Wkk5ZjhoZGlMX1RERFdidw?oc=5",
    "summary": "",
-   "publisher": "Progressive Railroading",
-   "published": "2026-12-28T16:27:58Z"
+   "publisher": "NewsBreak: Local News & Alerts",
+   "published": "2026-12-28T16:16:46Z"
   },
   {
    "title": "FedEx Freight Holding Company, Inc. (FDXF) Stock Price and Data",
@@ -348,6 +426,13 @@
    "summary": "",
    "publisher": "Business Insider",
    "published": "2026-12-28T14:12:17Z"
+  },
+  {
+   "title": "Rail News - CPKC Holiday Train raises nearly C$2M. For Railroad Career Professionals",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWnFoaTBoYi0zWkRuVGpWRHFGLVJSM2JpNERRMjk3SVA4bUdZS1FPZTByU3JyQThJd2VUdncxbHpKWmJ3a1dWQ0NLeVlqVGxfLTNMNWVVdDM0elhjZUhTQ1NHcV9TRTdwXzdBUnF2ajd1WkNjY185Qkp5cWdxTjBZY3VtUjI5NkE0MEtpaUtnbjN2dEtCbzVGT3M5bFBJblBMZERraFNMXzNCa0IwYkRuZy13QjZ6cFk?oc=5",
+   "summary": "",
+   "publisher": "Progressive Railroading",
+   "published": "2026-12-28T16:27:58Z"
   }
  ],
  "Google News – cross-border": [
@@ -468,46 +553,11 @@
  ],
  "Google News – tariffs": [
   {
-   "title": "First Shift: U.S. goods imports rise as shippers weigh January costs",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUFBMkVZckVpalhmNDhoX0w0ZTl2OTR6YnB3N3Z6VVhoS0w2RF83ekgtZ3M2NldzMTJYN3JOcTk1eHNLNnU5QVVDRHBVa01fZVJoYWFtYWhfT0pmY3BkZjNnUFdXcHlxdDN6clYxbVRLakxoT1JXNXU3eWR3VHE3aTdRZF9kMk1VMzRwb25SUUR6VzZGWllTSnozTQ?oc=5",
-   "summary": "",
-   "publisher": "Supply Chain Management Review",
-   "published": "2026-12-29T14:11:00Z"
-  },
-  {
    "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYV9sVktUTnRlN090clFoM2JJZE5RbTZhWWpkNWZkTm84dzk4Qkg5TjdIZkRGTC1tLVRQdmxLUlZJMW1yRktibzlYak1SWDdpQ1gwSmJtcTV6UmJ1X0xKRzJ5cER0S043bmRXSE9KTUh6ZXNWWmRkUHFhQlhnYkZxVzhaU1NVT0wzNklscEJkTmQ4clFNMVRkWGJrZndkVzZpOU9nTVRGekJsOVhzc1NodW9CVWg5SUhqQ0JmZ2xtNU8xTXptRnc?oc=5",
    "summary": "",
    "publisher": "FreightWaves",
    "published": "2026-12-29T14:44:17Z"
-  },
-  {
-   "title": "HSBC cuts SolarEdge price target to $20 on tariff and supply chain risks",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFWWlhfYWIyNmwzTGg3WUkyeGNHd0EtTWl1UXJQY2RmZDU2VWZKbkFXaE1Zb0kxTGdyVGVhMnFJWjlFZUVTc1hpaUFzN2JaeUhFYmdCSThoOXRHTEFuLW5GZE1SMURMZEpWcnkzdUhySlZJYVZsVDU3bThfb1NkSVNyaVdwc1BVek1kMGhTQmpubXVCbVpBU1ljTVRhZWM?oc=5",
-   "summary": "",
-   "publisher": "PrimeXBT",
-   "published": "2026-12-29T08:02:43Z"
-  },
-  {
-   "title": "SolarEdge stock price target cut to $20 by HSBC on tariff and supply chain risks",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTnFKNnMxdnFJN1liTXRXS3JRQ2I0SFFMTjhNREpQVmRyUWlaTkQ2anNLMlp1c1liaHRkRkY3NjFKTE5YTnRQZEoxazVRTEQyQnEwSzNhbWlSZk1WaU9BbmloSDZjek9MeFNMZk9VTlk0Q2lGLTM4UXJzOTkwNjRTeXp4RmNCbnlBZGdiMGprcHRCVDJxSkZ5SGUwZUZWdWNCSGZHZUVrZ2hqVXZJYjNXWVVla3dLS1VBSmIxLTliYnNKbVBTOXRpY2pQVkVYZEJJWkhQSVln?oc=5",
-   "summary": "",
-   "publisher": "Investing.com",
-   "published": "2026-12-29T07:08:24Z"
-  },
-  {
-   "title": "FMC to probe truck appointments, gate fees at SoCal ports",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdE5PeWlEWGRGeks1cnpUbHhhSnVtZC1Td01uTEdtcVpDZXFMSDZrSWVYZ3p2WENCVXJaN1dWZC1uc0pRV0luU0MxRHN4UFpERW5EMVMwYlN5eFBaUmNYS0IzTmYtTkR0S19UdHI1XzdFZm5tM0lsYS12eHZnWlF6cERVSVNzZzdtcVFKUGY4LUpaX1U1MktN?oc=5",
-   "summary": "",
-   "publisher": "Journal of Commerce",
-   "published": "2026-12-28T19:46:00Z"
-  },
-  {
-   "title": "Tight capacity, rising costs and practical AI: Trucking predictions for 2027",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1jYzd4djlYOUpuYXM1dElPRFlWcFJPbWU1Zjc1bkNwdmkxMmZJODBxWGRHQk5IWkZDVElXbWhob2ItT2U0bVM4el9PR3BudWJtOGdkQU5FeVhPZzZPbkZOY0FVVUlfeWtldEdMRnJNNmd2ZlJRdVdSdkl2QjF6a2pIbE10dnZ2NE1FQVc1RUhVbGwxWl9pUnNaa3JQYzI3TGZ3QkcwcGk1RWlXZE5yVzRoSEprWVpteEpF?oc=5",
-   "summary": "",
-   "publisher": "Commercial Carrier Journal",
-   "published": "2026-12-29T08:07:17Z"
   },
   {
    "title": "Top 10 trucking perspectives of 2026: Freight rates, EPA27, safety",
@@ -517,18 +567,11 @@
    "published": "2026-12-29T13:42:22Z"
   },
   {
-   "title": "Court order could unlock over $30B in additional tariff refunds, Supply Chain Dive reports",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SNUdJOHcyRV85UDVabElQaGpvdmVIak1VekNvNjBNUS1kZGsxZFltT2ZGc18zeGNzTFJ0a0FMdFI0ZXlSaTdPekVWYUN1MDFqUkE?oc=5",
-   "summary": "",
-   "publisher": "Digg",
-   "published": "2026-12-29T01:40:47Z"
-  },
-  {
-   "title": "First Shift: Hazmat and sourcing rules put shipping paperwork in focus",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1Q2UTdZLWQ2SjdVRnhkZ1JUR0QtRmpjM1FWSFkyMFpzYlY2Z2dZY2FiaW81UVUzMXgxbnltZ3R5MnVBUlpXVEY5U1RxQXUybDBYN0djMHlZUHNYbzEzSWpob3dJelVUajU4MG1ra1pXOTktZUl4Q2V5Y2ZZNVdfXzJIRjdjNzA2TmNZTnc2ZWRvcFBzS3R6S1RrV0xLODQ?oc=5",
+   "title": "First Shift: U.S. goods imports rise as shippers weigh January costs",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUFBMkVZckVpalhmNDhoX0w0ZTl2OTR6YnB3N3Z6VVhoS0w2RF83ekgtZ3M2NldzMTJYN3JOcTk1eHNLNnU5QVVDRHBVa01fZVJoYWFtYWhfT0pmY3BkZjNnUFdXcHlxdDN6clYxbVRLakxoT1JXNXU3eWR3VHE3aTdRZF9kMk1VMzRwb25SUUR6VzZGWllTSnozTQ?oc=5",
    "summary": "",
    "publisher": "Supply Chain Management Review",
-   "published": "2026-12-28T14:03:00Z"
+   "published": "2026-12-29T14:11:00Z"
   },
   {
    "title": "Moderating AI demand continues to soak up air freight capacity",
@@ -538,11 +581,46 @@
    "published": "2026-12-29T14:44:00Z"
   },
   {
-   "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BzdmdKZGxFOUZ3dTVrWERVck9rVGJIUERra0haUW1iWjlyNXVCTlZDU0F5OHVLbXFxNUZxVU5ZNXdiRVAxRThISVV5cmQwd1hrTzFvVko1eE9WeHhxdlVyOUFYNkRSVTBfMVpHVXh5enVPZndjR2VVcXd5dm1TZDYySlprXzBmRjZCZWttT21SRWVOcldGSWRkVm1vMWpoRDdjM3JFSDhzSmpITzltRHNnbnc?oc=5",
+   "title": "HSBC cuts SolarEdge price target to $20 on tariff and supply chain risks",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQUFWWlhfYWIyNmwzTGg3WUkyeGNHd0EtTWl1UXJQY2RmZDU2VWZKbkFXaE1Zb0kxTGdyVGVhMnFJWjlFZUVTc1hpaUFzN2JaeUhFYmdCSThoOXRHTEFuLW5GZE1SMURMZEpWcnkzdUhySlZJYVZsVDU3bThfb1NkSVNyaVdwc1BVek1kMGhTQmpubXVCbVpBU1ljTVRhZWM?oc=5",
+   "summary": "",
+   "publisher": "PrimeXBT",
+   "published": "2026-12-29T08:02:43Z"
+  },
+  {
+   "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWVmMk4yS2NyQ2Nab0NvZXBwVk12Q19KM0lTSHB5SVZSenA5Z2FqQ0Y5MkFLa18wRVpsbXBwSnl2RlN5b1hlczdfblJTaWJCZmplcEZ1RW1PYUVuQVd0MUFYUHdIUk9QNVlPZmdmaGVTUDhMWGd0Qjd2cDZBVU1Sbkp5dWJ6M1hrX0hUUHpCN1V0T0FvdGdKVXg1QjdteFlPR215TWtKdzQ3M25Gb0xwZFRDclpxMEx0aHFsNm95V3BUM3p0dnRZLThCNWU?oc=5",
    "summary": "",
    "publisher": "FreightWaves",
-   "published": "2026-12-28T19:37:27Z"
+   "published": "2026-12-29T13:00:00Z"
+  },
+  {
+   "title": "Tight capacity, rising costs and practical AI: Trucking predictions for 2027",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNU1jYzd4djlYOUpuYXM1dElPRFlWcFJPbWU1Zjc1bkNwdmkxMmZJODBxWGRHQk5IWkZDVElXbWhob2ItT2U0bVM4el9PR3BudWJtOGdkQU5FeVhPZzZPbkZOY0FVVUlfeWtldEdMRnJNNmd2ZlJRdVdSdkl2QjF6a2pIbE10dnZ2NE1FQVc1RUhVbGwxWl9pUnNaa3JQYzI3TGZ3QkcwcGk1RWlXZE5yVzRoSEprWVpteEpF?oc=5",
+   "summary": "",
+   "publisher": "Commercial Carrier Journal",
+   "published": "2026-12-29T08:07:17Z"
+  },
+  {
+   "title": "SolarEdge stock price target cut to $20 by HSBC on tariff and supply chain risks",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTnFKNnMxdnFJN1liTXRXS3JRQ2I0SFFMTjhNREpQVmRyUWlaTkQ2anNLMlp1c1liaHRkRkY3NjFKTE5YTnRQZEoxazVRTEQyQnEwSzNhbWlSZk1WaU9BbmloSDZjek9MeFNMZk9VTlk0Q2lGLTM4UXJzOTkwNjRTeXp4RmNCbnlBZGdiMGprcHRCVDJxSkZ5SGUwZUZWdWNCSGZHZUVrZ2hqVXZJYjNXWVVla3dLS1VBSmIxLTliYnNKbVBTOXRpY2pQVkVYZEJJWkhQSVln?oc=5",
+   "summary": "",
+   "publisher": "Investing.com",
+   "published": "2026-12-29T07:08:24Z"
+  },
+  {
+   "title": "First Shift: Hazmat and sourcing rules put shipping paperwork in focus",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1Q2UTdZLWQ2SjdVRnhkZ1JUR0QtRmpjM1FWSFkyMFpzYlY2Z2dZY2FiaW81UVUzMXgxbnltZ3R5MnVBUlpXVEY5U1RxQXUybDBYN0djMHlZUHNYbzEzSWpob3dJelVUajU4MG1ra1pXOTktZUl4Q2V5Y2ZZNVdfXzJIRjdjNzA2TmNZTnc2ZWRvcFBzS3R6S1RrV0xLODQ?oc=5",
+   "summary": "",
+   "publisher": "Supply Chain Management Review",
+   "published": "2026-12-28T14:03:00Z"
+  },
+  {
+   "title": "FMC to probe truck appointments, gate fees at SoCal ports",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdE5PeWlEWGRGeks1cnpUbHhhSnVtZC1Td01uTEdtcVpDZXFMSDZrSWVYZ3p2WENCVXJaN1dWZC1uc0pRV0luU0MxRHN4UFpERW5EMVMwYlN5eFBaUmNYS0IzTmYtTkR0S19UdHI1XzdFZm5tM0lsYS12eHZnWlF6cERVSVNzZzdtcVFKUGY4LUpaX1U1MktN?oc=5",
+   "summary": "",
+   "publisher": "Journal of Commerce",
+   "published": "2026-12-28T19:46:00Z"
   },
   {
    "title": "The agentic AI boom will force a supply chain value reckoning in 2027",
@@ -552,6 +630,13 @@
    "published": "2026-12-28T13:19:00Z"
   },
   {
+   "title": "Freight costs are now a top margin threat, CFOs plan to raise prices by 4% in 2027",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BzdmdKZGxFOUZ3dTVrWERVck9rVGJIUERra0haUW1iWjlyNXVCTlZDU0F5OHVLbXFxNUZxVU5ZNXdiRVAxRThISVV5cmQwd1hrTzFvVko1eE9WeHhxdlVyOUFYNkRSVTBfMVpHVXh5enVPZndjR2VVcXd5dm1TZDYySlprXzBmRjZCZWttT21SRWVOcldGSWRkVm1vMWpoRDdjM3JFSDhzSmpITzltRHNnbnc?oc=5",
+   "summary": "",
+   "publisher": "FreightWaves",
+   "published": "2026-12-28T19:37:27Z"
+  },
+  {
    "title": "$13M cargo theft case reveals how crews targeted trucks with drivers behind the wheel",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeVdVRUZTZnpPbVpuWm5HQkdfcWNOZ05PWUU4V3hnVm81b2M4WFdnV0NQNTN2akRmWE5ob2d4cnZWZDFabGl1bGhHZXNYWWp4eHJyNnNMWXNOZ1ZiLWQ1LURDQU5mNzAtaDlmNENzQUpBQ1V2QXQ3ZmVmWWFOblVHdjFiQUMtN0hWaUNFeXBjVm5OdC1aTEFNWWpyZVFfNllWVkVhVEVmZ2x4SlVPaloyMVVtOE5oMGNreVE?oc=5",
    "summary": "",
@@ -559,11 +644,11 @@
    "published": "2026-12-28T14:12:55Z"
   },
   {
-   "title": "US-Canada Auto Tariffs Could Double to 50% on New Year's Day as North American Supply Chain Counts Down",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xaGdiY1ZNSmlaR01mMFJBb2d5eDVkUFU5TUlvQnhNLUE3M092R2JvemFyNGdCUGRjTnFndUZqQ1F5UTRRMDR2dVc5U0h6VW9KSENpbk1hSkhiLWlKX0tJX3B1MGtIam16NmZHR1RadzJVX0tnSFE?oc=5",
+   "title": "These 3 Freight Dividend Stocks Have More Than 70 Combined Years of Consecutive Dividend Growth",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQakxPOURkNWJjM1JPWWh0b1Z4elRwT3VLc0NhQUZycVdNN2lWcm5hZzQxbWJJRkg2WVZHWmJSOVVxOV9xOUREcjdteHFybTZ1cDJKcEdwNGc3WDFLeEQtUWV4eTRJLTZHblN1TXg2YXZJNmFDeGM4Qy1NQWdJUGhmS084b0NuOFJwaWZCU2ZiMDFFT2p4ZFgwZ3U3YUdzSGhPcGswczh2a0hCdzlSSGtZck9QN3dtTzVybEtPdVZUQkpoYXJTa3hSNEp4QVAxbUVva1VhOG5n?oc=5",
    "summary": "",
-   "publisher": "BigGo Finance",
-   "published": "2026-12-28T18:15:00Z"
+   "publisher": "24/7 Wall St.",
+   "published": "2026-12-29T16:17:00Z"
   },
   {
    "title": "Russian Oil Exports by Arctic Route Jump Amid World Freight Crisis, Data Shows",
@@ -573,11 +658,25 @@
    "published": "2026-12-28T15:08:21Z"
   },
   {
-   "title": "How shipping lines turned global disruption into pricing power",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVFA0SmZneDNEVGI2VTNvcERreFFoQ0RwWEdtZ2MwbWtXWTVXamE5emc4YUtCTDBBOGpYRGtSYlVvdHdQVFdZblBtYW14Zy03Vm9tY21KaTdBN3ZxQlExQ01XSmRVNkJvN3d6bzEtTGJ2RVBJa3VNdll2aTF2TnlGMV94NXZ6WmJ6bzlRWUFwaTY?oc=5",
+   "title": "Court order could unlock over $30B in additional tariff refunds, Supply Chain Dive reports",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SNUdJOHcyRV85UDVabElQaGpvdmVIak1VekNvNjBNUS1kZGsxZFltT2ZGc18zeGNzTFJ0a0FMdFI0ZXlSaTdPekVWYUN1MDFqUkE?oc=5",
    "summary": "",
-   "publisher": "The Loadstar",
-   "published": "2026-12-29T09:02:39Z"
+   "publisher": "Digg",
+   "published": "2026-12-29T01:40:47Z"
+  },
+  {
+   "title": "Freight rates for small vessels in the Danube ports are falling",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOW0wd3JQZlFKckFQbXhnZm1SS3pFZVpkVTJoSU15c0hqUVpsYllJbmdvbkhKWjd4VG1BNDAyMFpCX19KTVpkUXQtWEVsa3RqRkphZkkwQ1RwcVVramFTNlhieE9QNHdiVUtQSnU2SWw3bkNGV2FXNktFM2ZFdERtYkZFbVI5bFFBLXZJM0c3dzU5QlRZdWVHVTln?oc=5",
+   "summary": "",
+   "publisher": "logos-pres",
+   "published": "2026-12-29T15:42:27Z"
+  },
+  {
+   "title": "US-Canada Auto Tariffs Could Double to 50% on New Year's Day as North American Supply Chain Counts Down",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9xaGdiY1ZNSmlaR01mMFJBb2d5eDVkUFU5TUlvQnhNLUE3M092R2JvemFyNGdCUGRjTnFndUZqQ1F5UTRRMDR2dVc5U0h6VW9KSENpbk1hSkhiLWlKX0tJX3B1MGtIam16NmZHR1RadzJVX0tnSFE?oc=5",
+   "summary": "",
+   "publisher": "BigGo Finance",
+   "published": "2026-12-28T18:15:00Z"
   },
   {
    "title": "Container freight rates stay high as shipping industry fears oversupply",
@@ -592,13 +691,6 @@
    "summary": "",
    "publisher": "Simply Wall St",
    "published": "2026-12-29T12:10:08Z"
-  },
-  {
-   "title": "Trade resumes at Bengal border ports after Sheikh Hasina’s failed return bid",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPUUh4RGl4eXgwZW1pWDJSbUdaNnAxeVNNUkRpNjZPUnE1U0hKVkZvbl9zZGxuS085WkxIMTdkck9qS0tVLVB0V3oyMVVtS19ySFA4N19TQXVQYjVrakp6T19iVHJvOWlpVnQ4MEQwRTdGN1RkTk1YTzZxZGJQSW92WG1VZFBERjJ6Yk1JTUI3VDVUMU5BM0lMWHpKMVhCUXA2d1lUYnIzLTFIQnBwUXVmSEZ0MkpZZmRVU1dDMFVxM0ZoYUtRdGd5YTJMZF8xM2o0a3czWWpwNUdabGU1czA0SF9xTXA2LV9FZk1DbdIB8gFBVV95cUxOT3dJcVhtV29Idm1ydjdQZWN3X3pROUlPQ2MxVFVtUHg1NUZhbHRlRjdHaS04SWY1elJ6UTA0RVBiQU1TdDFLTWVpYXN5cVc2VVlqS1dNdzk2UlplNGMyQ3lEczJ5YWgzUTdNTmh4MjhMTEZJLTFqZzEzcUYycWxBWVdJYkk3UTQ1M3VVM3l1cm11WVBiTEJnQXEwSk0yaVh1UVZ2X212dlFvZ3VYbmRnYy1iNHpZNTlOY3ZPakF3R0lZVzdyYnBtUlhheGhmS3oyVXhVc085WTNPeUZ1d0xqZkVsRXVYdXdUMkEzeHlSMkJwUQ?oc=5",
-   "summary": "",
-   "publisher": "The Economic Times",
-   "published": "2026-12-29T07:12:12Z"
   },
   {
    "title": "LPG carriers: record freight rates as voyages lengthen",
@@ -640,6 +732,27 @@
  ],
  "Google News – trucking rules": [
   {
+   "title": "Don’t take the bait: FMCSA warns truckers of MCS-150 phishing scam",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLUtlN2dwc3hVcm9Cbm50d0NLeGxuZHozS0FHMGczSU56ak00UndsNkJfOXljc2hLSmRxY1ppaG52NVZzYWFmUldxSlR1ZzNZVkpGU09teG4ta0pnT3RjQlowVnVWSmxmSms4LUlWOU1qVGF5c3g1RmhvbTc0QTByVnRBUTBDMTlyUTZ2MDdITExmT2kwWHRYOXAyMk9YZWhkQ2t4MGU2UVBWdUItRDQ2RnRhWFI?oc=5",
+   "summary": "",
+   "publisher": "TheTrucker.com",
+   "published": "2026-12-29T15:35:03Z"
+  },
+  {
+   "title": "Truckers want transparency. Brokers are fighting back.",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNR3cybzdLYjhLRWU3bXAxdldDQ0FrT016T0N0ZUpRUGljeTg4Um1xbzhrMUNRY0lHaVRNa0h4SW5UcDJ5b1VjdGhBU01tcl9TYXBBeEh4Zk1Da2xlZWQ5Q09JTWs0RS1Kcm9CMWlOZ3VMT1RFQlpfMVAxVXNCU3dUdl9n?oc=5",
+   "summary": "",
+   "publisher": "Land Line Media",
+   "published": "2026-12-29T16:59:19Z"
+  },
+  {
+   "title": "What are truckers saying about FMCSA’s broker transparency rule?",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3p4Yi1kdGJ5cVhEd0RjdlRMZ0ZXX003WDVoWFc2NFhJVkl4aVpzdWdSMDJnSGZva3ZjQjMzQzlyWnhsQ3BfRTBhckhjVnRXWjFaNGVDU29wTGktMi1UY1AwVDlLS1hTNVF0dlQ4TWFBd0lVRDlCVHpQcW52RlZfa3hKclVoZHZ1NERDOTFuZlJSQQ?oc=5",
+   "summary": "",
+   "publisher": "CDLLife",
+   "published": "2026-12-28T22:24:32Z"
+  },
+  {
    "title": "Truckers seek to bypass non-domiciled CDL rule through exemptions",
    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWENxSC13Z1ltYVVTMU1lb0hCeFdsNnVfUUk4alR2WElQYjZ5ajZFR0w2VW1JY1RfRUx2Z25CWUVEbUpxMDhlVDNuUWVMcGRIbkxYRFZxYS1Pa2dscnRlUFZ5dC13VURqMlhza1lMZWpKTXk3RndSWjYtd0plLTc1TV92UzQ5V0FxWmlZWlZoeHltQms?oc=5",
    "summary": "",
@@ -647,25 +760,11 @@
    "published": "2026-12-28T19:59:19Z"
   },
   {
-   "title": "What are truckers saying about FMCSA’s broker transparency rule?",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV3p4Yi1kdGJ5cVhEd0RjdlRMZ0ZXX003WDVoWFc2NFhJVkl4aVpzdWdSMDJnSGZva3ZjQjMzQzlyWnhsQ3BfRTBhckhjVnRXWjFaNGVDU29wTGktMi1UY1AwVDlLS1hTNVF0dlQ4TWFBd0lVRDlCVHpQcW52RlZfa3hKclVoZHZ1NERDOTFuZlJSQQ?oc=5",
-   "summary": "",
-   "publisher": "CDLLife",
-   "published": "2026-12-28T22:19:35Z"
-  },
-  {
    "title": "The 5 trucking stories that defined 2026",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPRVdBZGlDS3lOMDkzX1VRR2lWTkd0VklWSV9oZTFPTFNjNG9JQ21uV2FJV21PQnhJdkVyc05WZnVfRDhKQW83OHZDLWowTjBIaE9Sc3pJbzFnU2RRbnhfM2g4RWxwWERTZVRCdHBYSXFBT1REc0RrWHVxYXc0LVJKc1ZOTzRVTFVwbW8yaDFkRG1FeUVsV3hFTkR1SG5tSHE1?oc=5",
    "summary": "",
    "publisher": "Overdrive Magazine",
    "published": "2026-12-28T13:10:00Z"
-  },
-  {
-   "title": "Trucking Record Keeping: Why Scattered Records Cost Small Carriers",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaGxtNVdkcmtHekpkYUNpR2RfRHN2RjZDVjhWNkNEanh6LTFVeGNfaHdDektpYVNqWXk2WktGdE5NcTg3aEpQWHhkejZZU3JXNEFWSFp0S25TRlhJVnlOVlZ1MUZqVmxMc1JvajFHVmVlRFdvVHlDT3YtRS1ESkJGcDdDbFNhM2dkS21qOFVjYjd1VjBYRG1NNHNaVzZiWU1qRndWaXpCdnVNUThDbWhlSHh0WEc4QnlBX29jWnplTkVMOFluYm1mNlhUZndqbmdNZ2FZVURn?oc=5",
-   "summary": "",
-   "publisher": "Commercial Carrier Journal",
-   "published": "2026-12-28T20:04:46Z"
   },
   {
    "title": "Global Cargo Control Launches Free Hub for U.S. Truck Drivers: Jobs, Parking, CDL Schools and Tools",
@@ -686,11 +785,32 @@
  ],
  "Google News – port disruptions": [
   {
+   "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMnVGMWVCYU1aTU0zUFR2eENoNDZJVWlTQjJKdjNteXgtek1YdXYtd1U2ZmUtSzJza1VFczdWeENtLVpFOGUxcURDNVNrV1duazhROC1vQmM0NmQ1TlktdGlaSVJrZTUxbmp1QXFsWkhCbHhvRmd5ckh5ajV5M1RBNkRLXzNLUVNhdTRoSGJpektaT3dqdnFmMXRPNVc1X2dpTmlmcDktSTBRYWFKNGc?oc=5",
+   "summary": "",
+   "publisher": "gCaptain",
+   "published": "2026-12-29T16:19:50Z"
+  },
+  {
    "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYV9sVktUTnRlN090clFoM2JJZE5RbTZhWWpkNWZkTm84dzk4Qkg5TjdIZkRGTC1tLVRQdmxLUlZJMW1yRktibzlYak1SWDdpQ1gwSmJtcTV6UmJ1X0xKRzJ5cER0S043bmRXSE9KTUh6ZXNWWmRkUHFhQlhnYkZxVzhaU1NVT0wzNklscEJkTmQ4clFNMVRkWGJrZndkVzZpOU9nTVRGekJsOVhzc1NodW9CVWg5SUhqQ0JmZ2xtNU8xTXptRnc?oc=5",
    "summary": "",
    "publisher": "FreightWaves",
    "published": "2026-12-29T14:44:17Z"
+  },
+  {
+   "title": "Heavy imports straining Southern California ports, inland rail assets",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdDhMMEpmcXE4S0tybVdsRHgzbUtic01CLVlYb2lNMzNIVEhvWTZRQ0twUjhGVjJPZnlTck12Q0pKOGVvVWREeFp3eE5TWmFLVVU1TEMzRVhBNFhOSW5tQ2NfMldrd085dk4tYkJ4UEJxbHJWaV90RzVhNW9wYmQ3T0ZpNTFiN2pGbW1tdUpiZEx4Z0p5YVp3UWtMS09ZYTRBREhvMlQ1NA?oc=5",
+   "summary": "",
+   "publisher": "Journal of Commerce",
+   "published": "2026-12-29T15:57:00Z"
+  },
+  {
+   "title": "Asia-US West Coast container rates climb for second week on pre-Lunar New Year demand, tariff fears",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeWVmMk4yS2NyQ2Nab0NvZXBwVk12Q19KM0lTSHB5SVZSenA5Z2FqQ0Y5MkFLa18wRVpsbXBwSnl2RlN5b1hlczdfblJTaWJCZmplcEZ1RW1PYUVuQVd0MUFYUHdIUk9QNVlPZmdmaGVTUDhMWGd0Qjd2cDZBVU1Sbkp5dWJ6M1hrX0hUUHpCN1V0T0FvdGdKVXg1QjdteFlPR215TWtKdzQ3M25Gb0xwZFRDclpxMEx0aHFsNm95V3BUM3p0dnRZLThCNWU?oc=5",
+   "summary": "",
+   "publisher": "FreightWaves",
+   "published": "2026-12-29T13:00:00Z"
   },
   {
    "title": "FMC to probe truck appointments, gate fees at SoCal ports",
@@ -702,11 +822,11 @@
  ],
  "Bing News – port disruptions": [
   {
-   "title": "Port congestion relief still uncertain as PPA reviews drag on",
-   "link": "https://tribune.net.ph/2026/12/29/port-congestion-relief-still-uncertain-as-ppa-reviews-drag-on",
-   "summary": "Relief from port congestion remains uncertain as the proposed government guidelines on cargo handling and logistics charges are still awaiting review by four agencies, delaying the implementation ...",
-   "publisher": "Daily Tribune",
-   "published": "2026-12-29T01:25:00Z"
+   "title": "FMC Launches Investigation Into $317 Million-a-Year Southern California Port Fee Program",
+   "link": "https://gcaptain.com/fmc-launches-investigation-into-317-million-a-year-southern-california-port-fee-program/",
+   "summary": "The Federal Maritime Commission (FMC) has launched an investigation into the fees and truck congestion mitigation policies established by container terminal operators at the ports of Los Angeles and ...",
+   "publisher": "gCaptain",
+   "published": "2026-12-29T08:18:00Z"
   },
   {
    "title": "Agencies review port congestion, cargo handling rules",
@@ -732,6 +852,13 @@
  "Federal Register – FRA": [],
  "Federal Register – Customs": [],
  "Google News – regulators": [
+  {
+   "title": "FMC opens investigation Into truck appointments, gate fees at Los Angeles and Long Beach ports",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYV9sVktUTnRlN090clFoM2JJZE5RbTZhWWpkNWZkTm84dzk4Qkg5TjdIZkRGTC1tLVRQdmxLUlZJMW1yRktibzlYak1SWDdpQ1gwSmJtcTV6UmJ1X0xKRzJ5cER0S043bmRXSE9KTUh6ZXNWWmRkUHFhQlhnYkZxVzhaU1NVT0wzNklscEJkTmQ4clFNMVRkWGJrZndkVzZpOU9nTVRGekJsOVhzc1NodW9CVWg5SUhqQ0JmZ2xtNU8xTXptRnc?oc=5",
+   "summary": "",
+   "publisher": "FreightWaves",
+   "published": "2026-12-29T14:44:17Z"
+  },
   {
    "title": "US and Dominican Republic Seize Diesel Cargo for Cuba",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5OUTd2MjF1ckIxTWFsc1NBaTdTUHJuZ3k2YnQtWWJxZ01lSTJ3TS02Y2pRS1R5cHdIaE52eV8tWkYxY2FmcldOOV9aTDRDVEo4MDVNMHBNRlo?oc=5",
@@ -771,109 +898,130 @@
  "Customs trade news": [],
  "Google Alert – intermodal": [
   {
+   "title": "Railway Age's Next-Gen Freight Rail 2027 to Offer Executive Perspectives",
+   "link": "https://www.railwayage.com/news/next-gen-freight-rail-executive-perspectives/",
+   "summary": "Learn about the latest tech innovations increasing safety and reliability. Delve into intermodal growth and learn about the investments in ...",
+   "publisher": "railwayage.com",
+   "published": "2026-12-29T20:00:43Z"
+  },
+  {
+   "title": "Woman Found Dead at Milwaukee Intermodal Station on Christmas, Death Ruled Accidental",
+   "link": "https://hoodline.com/2026/12/woman-found-dead-at-milwaukee-intermodal-station-on-christmas-death-ruled-accidental/",
+   "summary": "A 34-year-old woman died at Milwaukee's Intermodal Station on Christmas Day. The Medical Examiner ruled the death accidental and not suspicious.",
+   "publisher": "hoodline.com",
+   "published": "2026-12-29T19:26:12Z"
+  },
+  {
+   "title": "Death investigation underway after person pronounced dead at Milwaukee Intermodal ...",
+   "link": "https://www.tmj4.com/videos/news/local-news/county-reporting/milwaukee-county/death-investigation-underway-after-person-pronounced-dead-at-milwaukee-intermodal-station-on-christmas",
+   "summary": "Death investigation underway after person pronounced dead at Milwaukee Intermodal Station on Christmas. Live Stream Schedule. 12:00AM. TMJ4 News 24/7.",
+   "publisher": "tmj4.com",
+   "published": "2026-12-29T18:20:15Z"
+  },
+  {
+   "title": "UniUni Shuts up Shop - SupplyChainBrain",
+   "link": "https://www.supplychainbrain.com/logistics/last-mile-delivery/article/16614402/uniuni-shuts-up-shop",
+   "summary": "Rail & Intermodal · Reverse Logistics · Service Parts Management · Transportation & Distribution · Technology · All Technology · Artificial ...",
+   "publisher": "supplychainbrain.com",
+   "published": "2026-12-29T18:08:08Z"
+  },
+  {
+   "title": "Death investigation underway after person pronounced dead at Milwaukee Intermodal ...",
+   "link": "https://www.newsbreak.com/tmj4-news-563676/5097359160458-death-investigation-underway-after-person-pronounced-dead-at-milwaukee-intermodal-station-on-christmas",
+   "summary": "Death investigation underway after person pronounced dead at Milwaukee Intermodal Station on Christmas. avatar img. 1. 0. Share. Comments. Response.",
+   "publisher": "newsbreak.com",
+   "published": "2026-12-29T18:00:13Z"
+  },
+  {
+   "title": "Chile bids to revive rail-truck logistics route to Vaca Muerta - BNamericas",
+   "link": "https://www.bnamericas.com/en/news/chile-bids-to-revive-rail-truck-logistics-route-to-vaca-muerta",
+   "summary": "EFE plans a 30,000m² intermodal center in Victoria. \"We have identified in Victoria a strategic opportunity for the growth of rail freight ...",
+   "publisher": "bnamericas.com",
+   "published": "2026-12-29T17:57:02Z"
+  },
+  {
+   "title": "Person pronounced dead at Milwaukee Intermodal Station; investigation underway - TMJ4",
+   "link": "https://www.tmj4.com/news/local-news/county-reporting/milwaukee-county/death-investigation-underway-after-person-pronounced-dead-at-milwaukee-intermodal-station-on-christmas",
+   "summary": "A death investigation is underway after a person was pronounced dead at Milwaukee Intermodal Station on Christmas, according to Milwaukee police.",
+   "publisher": "tmj4.com",
+   "published": "2026-12-29T17:23:53Z"
+  },
+  {
+   "title": "These 3 Freight Dividend Stocks Have More Than 70 Combined Years of Consecutive ...",
+   "link": "https://247wallst.com/investing/2026/12/29/these-3-freight-dividend-stocks-have-more-than-70-combined-years-of-consecutive-dividend-growth/",
+   "summary": "... intermodal rail containers. All three pay a growing dividend that takes up a modest share of earnings. C.H. Robinson has the standout record. It ...",
+   "publisher": "247wallst.com",
+   "published": "2026-12-29T16:21:57Z"
+  },
+  {
+   "title": "Beyond airfares: The infrastructure of national competitiveness (Part II) - Nigerian NewsDirect",
+   "link": "https://nigeriannewsdirect.com/beyond-airfares-the-infrastructure-of-national-competitiveness-part-ii/",
+   "summary": "That is the economic logic of President Bola Ahmed Tinubu's intermodal transport programme. Use aircraft where time matters most. Use rail where ...",
+   "publisher": "nigeriannewsdirect.com",
+   "published": "2026-12-29T15:36:40Z"
+  },
+  {
+   "title": "Rail News - U.S. intermodal , carload traffic climbs in Week 50. For Railroad Career Professionals",
+   "link": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
+   "summary": "U.S. freight railroads hauled 542,076 carloads and intermodal units during the week ending Dec. 19, up 11.3% compared with traffic from the same ...",
+   "publisher": "progressiverailroading.com",
+   "published": "2026-12-29T15:34:02Z"
+  },
+  {
+   "title": "Joseph Patrick Cunningham - Crowder Funeral Home",
+   "link": "https://www.crowderfuneralhome.com/obituaries/joseph-patrick-cunningham/",
+   "summary": "Over the years, RCS grew to serve the intermodal shipping industry throughout North and Central America and the Caribbean, becoming one of the ...",
+   "publisher": "crowderfuneralhome.com",
+   "published": "2026-12-29T14:44:50Z"
+  },
+  {
+   "title": "Intermodal Fuel Fee update in BENELUX (Belgium, Netherlands, Luxembourg) - Maersk",
+   "link": "https://www.maersk.com/news/articles/2026/12/29/benelux-intermodal-fuel-surcharge-update",
+   "summary": "Maersk revises Intermodal Fuel Fees for Belgium, Netherlands and Luxembourg to 6% for truck and barge, and 3% for RCO, from 4 to 18 January 2027.",
+   "publisher": "maersk.com",
+   "published": "2026-12-29T14:38:42Z"
+  },
+  {
+   "title": "Container freight index from China's Ningbo to Europe jumps 10.8% - Portnews",
+   "link": "https://en.portnews.ru/news/401407/",
+   "summary": "Major container lines have announced increases in intermodal fuel charges and low-water surcharges from January 2027. On North American routes ...",
+   "publisher": "en.portnews.ru",
+   "published": "2026-12-29T14:32:10Z"
+  },
+  {
+   "title": "Universal Logistics Holdings, Inc. Common Stock (ULH) Stock Price and Data - Business Insider",
+   "link": "https://www.businessinsider.com/markets/stocks/ulh-stock",
+   "summary": "... intermodal , dedicated, and value-added services. The firm has three reportable segments, namely contract logistics, intermodal , and trucking.",
+   "publisher": "businessinsider.com",
+   "published": "2026-12-29T14:09:23Z"
+  },
+  {
+   "title": "Einride lines up more funding, West Coast seeing a 'furious pull-forward' - FleetOwner",
+   "link": "https://www.fleetowner.com/news/news/55427306/einride-raises-20m-la-imports-surge-hub-group-faces-risk",
+   "summary": "Einride lands $20M+ in contract-backed funding, Port of LA volumes surge ahead of tariffs, and an analyst warns Hub Group could miss the intermodal",
+   "publisher": "fleetowner.com",
+   "published": "2026-12-29T13:44:12Z"
+  },
+  {
+   "title": "Tajikistan plans new terminals as traffic exceeds capacity - RailFreight.com",
+   "link": "https://www.railfreight.com/intermodal/2026/12/29/tajikistan-plans-new-terminals-as-traffic-exceeds-capacity/",
+   "summary": "East-West Intermodal Logistics. Dutch Container Merchants. Knowledge partners. UIC. ERFA. UIRR. RailFreight.com is published by ProMedia Group",
+   "publisher": "railfreight.com",
+   "published": "2026-12-29T11:25:48Z"
+  },
+  {
+   "title": "SOCEP Invests RON 281M in Port of Constanța Terminal Upgrade - The Romania Journal",
+   "link": "https://www.romaniajournal.ro/business/socep-invests-ron-281m-in-port-of-constanta-terminal-upgrade/",
+   "summary": "SOCEP shareholders approved a RON 281M investment to modernize its intermodal freight terminal in the Port of Constanta.",
+   "publisher": "romaniajournal.ro",
+   "published": "2026-12-29T10:53:47Z"
+  },
+  {
    "title": "SOCEP shareholders approved the investment of 281 million lei for the modernization ... - Informat.ro",
    "link": "https://informat.ro/en/economy/socep-approves-ron-281-million-investment-for-intermodal-terminal-154079",
    "summary": "... intermodal freight terminal under the Transport Program 2021-2027. The decision was made at the Extraordinary General Meeting on December 28 and ...",
    "publisher": "informat.ro",
    "published": "2026-12-29T10:15:45Z"
-  },
-  {
-   "title": "Keeping the world moving: road transport's year of resilience - IRU",
-   "link": "https://www.iru.org/news-resources/newsroom/keeping-world-moving-road-transports-year-resilience",
-   "summary": "... intermodal TIR shipment, transporting automotive parts by rail and road to Uzbekistan. China launches first intermodal TIR shipment The goods ...",
-   "publisher": "iru.org",
-   "published": "2026-12-29T07:52:16Z"
-  },
-  {
-   "title": "Explore !!7 Premium IPTV Options for Modern Homes - Steady",
-   "link": "https://steady.page/fr/dee29733-1f86-4d3a-b192-87d51de1e9df/posts/bed2c169-41d8-49e8-99fe-2af48068b884",
-   "summary": "sends television programming over an internet connection. The viewing experience depends on the provider's rights, available channels, your internet ...",
-   "publisher": "steady.page",
-   "published": "2026-12-29T06:59:11Z"
-  },
-  {
-   "title": "Pramono: Integrated Transit Fare System Built on Fairness - Berita Jakarta",
-   "link": "https://m.beritajakarta.id/en/read/157733/pramono-integrated-transit-fare-system-built-on-fairness",
-   "summary": "The Jakarta government is also offering two transit pass options: an intramodal pass specifically for Transjakarta and an intermodal pass across ...",
-   "publisher": "m.beritajakarta.id",
-   "published": "2026-12-29T06:48:35Z"
-  },
-  {
-   "title": "Thai Chassis Maker Challenges Commerce's Equityworthiness, AFA Findings",
-   "link": "https://tradelawdaily.com/article/2026/12/29/thai-chassis-maker-challenges-commerces-equityworthiness-afa-findings-2612280001?BC=bc_6b3343a615b58",
-   "summary": "Thai chassis manufacturer Dee Siam Manufacturing and affiliated importer CIMC Intermodal Equipment urged the Court of International Trade to ...",
-   "publisher": "tradelawdaily.com",
-   "published": "2026-12-29T05:23:41Z"
-  },
-  {
-   "title": "Beijing-Pinggu logistics hub opens north rail yard, capacity up to 13M tonnes - China.org.cn",
-   "link": "http://www.china.org.cn/2026-12/29/content_118831555.shtml",
-   "summary": "... intermodal \"land port gateway\" to eastern Beijing ... intermodal \"land port gateway\" to eastern Beijing. On Dec. 28, China-Europe and Central ...",
-   "publisher": "china.org.cn",
-   "published": "2026-12-29T02:55:25Z"
-  },
-  {
-   "title": "CSX Corp. Schedules Fourth Quarter 2026 Earnings Release and Conference Call",
-   "link": "https://www.quiverquant.com/news/CSX+Corp.+Schedules+Fourth+Quarter+2026+Earnings+Release+and+Conference+Call",
-   "summary": "CSX, based in Jacksonville, Florida, is a key transportation provider, offering rail and intermodal services across various markets, and has been ...",
-   "publisher": "quiverquant.com",
-   "published": "2026-12-29T01:25:13Z"
-  },
-  {
-   "title": "Wisconsin 3PL's Mexico revenue surges 837% on manufacturing boom - FreightWaves",
-   "link": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom",
-   "summary": "The Laredo location serves as a hub for cross-border operations, providing logistics services including dry van, flatbed, oversize freight, intermodal ...",
-   "publisher": "freightwaves.com",
-   "published": "2026-12-29T01:03:23Z"
-  },
-  {
-   "title": "Slovakia secures €1b in EU recovery funds but some milestones left unmet - The Brussels Times",
-   "link": "https://www.brusselstimes.com/eu-affairs/2466028/slovakia-secures-e1b-in-eu-recovery-funds-but-some-milestones-left-unmet",
-   "summary": "... intermodal transport units — as well as one target on technical assistance to speed up permits for renewable energy projects, had not been fully met.",
-   "publisher": "brusselstimes.com",
-   "published": "2026-12-28T22:45:45Z"
-  },
-  {
-   "title": "US Trade Policy Set to Reshape Shipping Outlook in Early 2027",
-   "link": "https://www.hellenicshippingnews.com/us-trade-policy-set-to-reshape-shipping-outlook-in-early-2027/",
-   "summary": "... Intermodal's analyst noted. He added that “in this context, potential frontloading of US containerised imports, combined with the seasonal ...",
-   "publisher": "hellenicshippingnews.com",
-   "published": "2026-12-28T22:03:52Z"
-  },
-  {
-   "title": "Forecast staying on autopilot most of this last week of 2026 - CBS 58",
-   "link": "https://www.cbs58.com/news/k3gVDK6dPsA8uQwX",
-   "summary": "... 34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day · CBS58 Weather Logo. Milwaukee, WI.",
-   "publisher": "cbs58.com",
-   "published": "2026-12-28T20:36:49Z"
-  },
-  {
-   "title": "Schneider Fast Track delivering 95% on time in first year - TheTrucker.com",
-   "link": "https://www.thetrucker.com/trucking-news/breaking-news/schneider-fast-track-delivering-95-on-time-in-first-year",
-   "summary": "As fuel costs continue to put pressure on transportation budgets, more shippers are turning to intermodal as a flexible, cost-effective alternative.",
-   "publisher": "thetrucker.com",
-   "published": "2026-12-28T19:52:14Z"
-  },
-  {
-   "title": "34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day",
-   "link": "https://www.newsbreak.com/news/5095398574231-34-year-old-discovered-dead-at-milwaukee-intermodal-station-on-christmas-day",
-   "summary": "MILWAUKEE (WDJT) -- Milwaukee police say life-saving measures were preconformed after a 34-year-old was found unresponsive in the area of the ...",
-   "publisher": "newsbreak.com",
-   "published": "2026-12-28T18:40:12Z"
-  },
-  {
-   "title": "Circle Purchases 2807 Treasury Shares for Euro 50275 Between Dec. 21 and Dec. 23, 2026",
-   "link": "https://www.tipranks.com/news/company-announcements/circle-purchases-2807-treasury-shares-for-euro-50275-between-dec-21-and-dec-23-2026",
-   "summary": "... intermodal logistics sectors. It also provides international consulting on Green Deal and energy-transition matters. Between 21 and 23 December ...",
-   "publisher": "tipranks.com",
-   "published": "2026-12-28T18:30:41Z"
-  },
-  {
-   "title": "Gov.-elect David Crowley lists record as he leaves Milwaukee County executive post",
-   "link": "https://www.cbs58.com/news/NjsEMUluMrvhOw38",
-   "summary": "... 34-year-old discovered dead at Milwaukee Intermodal Station on Christmas Day ...",
-   "publisher": "cbs58.com",
-   "published": "2026-12-28T17:43:39Z"
   }
  ],
  "Google Alert – IANA": [],
@@ -891,37 +1039,65 @@
    "summary": "MaritimePort News Drayage . Michael Angell, Senior Editor, East Coast Ports | Dec 28, 2026, 2:46 PM EST. printmail · X · Facebook · LinkedIn.",
    "publisher": "joc.com",
    "published": "2026-12-28T19:50:01Z"
-  },
-  {
-   "title": "4 Gen Logistics expands electric semi fleet at Port of Long Beach - Dosya Haber",
-   "link": "https://dosyahaber.com/post/4-gen-logistics-expands-electric-semi-fleet-at-port-of-long-beach-17537384627419",
-   "summary": "LONG BEACH — Southern California drayage carrier 4 Gen Logistics has put 20 new Volvo VNR Electric semi trucks into service at the Port of Long ...",
-   "publisher": "dosyahaber.com",
-   "published": "2026-12-28T12:07:33Z"
   }
  ],
  "Google Alert – chassis": [],
  "Google Alert – Class I railroads": [
   {
-   "title": "Rail News - Clemson University joins research consotium at TTC. For Railroad Career Professionals",
-   "link": "https://www.progressiverailroading.com/rail_industry_trends/news/Clemson-University-joins-research-consotium-at-TTC--78304",
-   "summary": "Railroad industry news about: TTC, Transportation Technology Center ... Class I CEOs On The Year Ahead · Transit Agency Leaders Size Up 2027.",
-   "publisher": "progressiverailroading.com",
-   "published": "2026-12-28T16:28:31Z"
+   "title": "Gateway Development Commission CEO Prendergast to retire - Trains Magazine",
+   "link": "https://www.trains.com/pro/passenger/gateway-development-commission-ceo-prendergast-to-retire/",
+   "summary": "Class I · Short Lines & Regionals · Switching & Terminal · Intermodal ... Railroad president, will become acting CEO of the Gateway commission. MTA ...",
+   "publisher": "trains.com",
+   "published": "2026-12-29T18:30:14Z"
   },
   {
-   "title": "CPKC Holiday Train raises nearly C$2M - Progressive Railroading",
-   "link": "https://www.progressiverailroading.com/canadian_pacific_kansas_city/news/CPKC-Holiday-Train-raises-nearly-C2M--78306",
-   "summary": "Railroad industry news about: CPKC, Holiday Train, food banks ... Class I's network, CPKC officials said in a press release. The 2026 ...",
-   "publisher": "progressiverailroading.com",
-   "published": "2026-12-28T16:28:27Z"
+   "title": "Year in Review: Five Logistics M&As Shaking Up Apparel Supply Chains - WWD",
+   "link": "https://wwd.com/sourcing-journal/logistics/year-in-review-five-logistics-deals-apparel-supply-chain-2026-mergers-acquisitions-1239514231/",
+   "summary": "The application must prove that a Class I railroad merger can enhance competition rather than merely preserve it. A merger between the railroads ...",
+   "publisher": "wwd.com",
+   "published": "2026-12-29T15:58:16Z"
   },
   {
-   "title": "Roy Holmes Blanchard, 1938-2026 - Railway Age",
-   "link": "https://www.railwayage.com/news/roy-holmes-blanchard-1938-2026/",
-   "summary": "... railroad in central New Jersey. His career and his passion combined in ... Class I Briefs: CPKC, BNSF · FRA Sets 'English-Language Proficiency ...",
+   "title": "I'd Put $100,000 Into Any One Of These 3 Dividend Stocks | Seeking Alpha",
+   "link": "https://seekingalpha.com/article/4980644-id-put-100000-into-any-one-of-these-3-dividend-stocks",
+   "summary": "I once owned three Class I railroads and two self-storage REITs, just ... Do I already own this investment through a similar company (my railroad and ...",
+   "publisher": "seekingalpha.com",
+   "published": "2026-12-29T15:41:42Z"
+  },
+  {
+   "title": "Sacramento Regional Transit awarded millions for light- rail station, tie project",
+   "link": "https://www.progressiverailroading.com/passenger_rail/news/Sacramento-Regional-Transit-awarded-millions-for-light-rail-station-tie-project--78307",
+   "summary": "Railroad industry news about: Sacramento Regional Transit District ... Class I CEOs On The Year Ahead · Transit Agency Leaders Size Up 2027.",
+   "publisher": "progressiverailroading.com",
+   "published": "2026-12-29T15:34:04Z"
+  },
+  {
+   "title": "Rail News - U.S. intermodal, carload traffic climbs in Week 50. For Railroad Career Professionals",
+   "link": "https://www.progressiverailroading.com/rail_industry_trends/news/US-intermodal-carload-traffic-climbs-in-Week-50--78308",
+   "summary": "Railroad industry news about: U.S. freight- rail traffic, AAR ... Class I CEOs On The Year Ahead · Transit Agency Leaders Size Up 2027.",
+   "publisher": "progressiverailroading.com",
+   "published": "2026-12-29T15:34:02Z"
+  },
+  {
+   "title": "Norfolk Southern helps transport remembrance wreaths to honor veterans",
+   "link": "https://www.progressiverailroading.com/norfolk_southern/news/Norfolk-Southern-helps-transport-remembrance-wreaths-to-honor-veterans--78309",
+   "summary": "Railroad industry news about: Norfolk Southern Railway , Kristin Wong ... Class I's network. The partnership supports a nationwide effort that ...",
+   "publisher": "progressiverailroading.com",
+   "published": "2026-12-29T15:30:31Z"
+  },
+  {
+   "title": "STV Earns ACEC Transportation Awards - Railway Age",
+   "link": "https://www.railwayage.com/passenger/stv-earns-acec-transportation-awards/",
+   "summary": "Class I · Short Lines & Regionals · Switching & Terminal · Intermodal · Railway Age's Next-Gen Freight Rail 2027 to Offer Executive Perspectives.",
    "publisher": "railwayage.com",
-   "published": "2026-12-28T16:20:59Z"
+   "published": "2026-12-29T15:08:24Z"
+  },
+  {
+   "title": "Railway Age's Next-Gen Freight Rail 2027 to Offer Executive Perspectives",
+   "link": "https://www.railwayage.com/news/next-gen-freight-rail-executive-perspectives/",
+   "summary": "Need more reasons to attend? Here are six: Interact with Class I and Short Line/Regional Railroad Chief Executives—including Dan Smith, Railway Age's ...",
+   "publisher": "railwayage.com",
+   "published": "2026-12-29T14:00:43Z"
   }
  ]
 }
