@@ -32,15 +32,7 @@
  "Bing News – Class I railroads": [],
  "Bing News – rail freight": [],
  "Bing News – container volumes": [],
- "Bing News – UP and NS merger": [
-  {
-   "title": "How uniting Union Pacific and Norfolk Southern could fuel Georgia’s farms",
-   "link": "https://www.ajc.com/opinion/2026/12/union-pacific-norfolk-souther-merger-farmers/",
-   "summary": "The cost of diesel fuel is making it more expensive to transport agricultural products. A successful Union Pacific-Norfolk Southern merger could lower costs.",
-   "publisher": "The Atlanta Journal-Constitution",
-   "published": "2026-12-25T03:30:00Z"
-  }
- ],
+ "Bing News – UP and NS merger": [],
  "Bing News – IANA": [],
  "Google News – IANA": [
   {
@@ -520,6 +512,13 @@
  ],
  "Bing News – port disruptions": [
   {
+   "title": "Port congestion relief still uncertain as PPA reviews drag on",
+   "link": "https://tribune.net.ph/2026/12/29/port-congestion-relief-still-uncertain-as-ppa-reviews-drag-on",
+   "summary": "Relief from port congestion remains uncertain as the proposed government guidelines on cargo handling and logistics charges are still awaiting review by four agencies, delaying the implementation ...",
+   "publisher": "Daily Tribune",
+   "published": "2026-12-28T11:25:00Z"
+  },
+  {
    "title": "Agencies review port congestion, cargo handling rules",
    "link": "https://manilastandard.net/transport-tourism/agencies-review-port-congestion-cargo-handling-rules",
    "summary": "Government agencies are still reviewing a proposed joint administrative order (JAO) to address port congestion and regulate cargo handling and logistics charges ...",
@@ -597,6 +596,27 @@
  "Customs trade news": [],
  "Google Alert – intermodal": [
   {
+   "title": "Wisconsin 3PL's Mexico revenue surges 837% on manufacturing boom - FreightWaves",
+   "link": "https://www.freightwaves.com/news/wisconsin-3pls-mexico-revenue-surges-837-on-manufacturing-boom",
+   "summary": "The Laredo location serves as a hub for cross-border operations, providing logistics services including dry van, flatbed, oversize freight, intermodal ...",
+   "publisher": "freightwaves.com",
+   "published": "2026-12-29T01:03:23Z"
+  },
+  {
+   "title": "Slovakia secures €1b in EU recovery funds but some milestones left unmet - The Brussels Times",
+   "link": "https://www.brusselstimes.com/eu-affairs/2466028/slovakia-secures-e1b-in-eu-recovery-funds-but-some-milestones-left-unmet",
+   "summary": "... intermodal transport units — as well as one target on technical assistance to speed up permits for renewable energy projects, had not been fully met.",
+   "publisher": "brusselstimes.com",
+   "published": "2026-12-28T22:45:45Z"
+  },
+  {
+   "title": "US Trade Policy Set to Reshape Shipping Outlook in Early 2027",
+   "link": "https://www.hellenicshippingnews.com/us-trade-policy-set-to-reshape-shipping-outlook-in-early-2027/",
+   "summary": "... Intermodal's analyst noted. He added that “in this context, potential frontloading of US containerised imports, combined with the seasonal ...",
+   "publisher": "hellenicshippingnews.com",
+   "published": "2026-12-28T22:03:52Z"
+  },
+  {
    "title": "Schneider Fast Track delivering 95% on time in first year - TheTrucker.com",
    "link": "https://www.thetrucker.com/trucking-news/breaking-news/schneider-fast-track-delivering-95-on-time-in-first-year",
    "summary": "As fuel costs continue to put pressure on transportation budgets, more shippers are turning to intermodal as a flexible, cost-effective alternative.",
@@ -672,41 +692,6 @@
    "summary": "Besides trucking, most entities offer logistics and intermodal services as well as value-added services like container drayage, truckload brokerage, ...",
    "publisher": "nasdaq.com",
    "published": "2026-12-28T08:51:58Z"
-  },
-  {
-   "title": "The Zacks Analyst Blog Highlights NextEra, Union Pacific, Lockheed Martin, Smith-Midland ...",
-   "link": "https://www.nasdaq.com/articles/zacks-analyst-blog-highlights-nextera-union-pacific-lockheed-martin-smith-midland-and",
-   "summary": "Domestic intermodal gains and improving international traffic broaden volume opportunities. Pricing discipline and network productivity underpin ...",
-   "publisher": "nasdaq.com",
-   "published": "2026-12-28T08:41:09Z"
-  },
-  {
-   "title": "Hutchison Ports YANTIAN surpasses 17 million TEUs for the first time - Container News",
-   "link": "https://container-news.com/hutchison-ports-yantian-surpasses-17-million-teus-for-the-first-time/",
-   "summary": "Strengthening feeder and intermodal connectivity. Marking 33 years of feeder cooperation between Shenzhen and Hong Kong, YANTIAN recorded a 17 ...",
-   "publisher": "container-news.com",
-   "published": "2026-12-28T08:04:31Z"
-  },
-  {
-   "title": "2026 Review: Lagos MOT Advances Mobility, Safety, Infrastructure",
-   "link": "https://independent.ng/2026-review-lagos-mot-advances-mobility-safety-infrastructure/",
-   "summary": "... intermodal connectivity across road, rail and water transportation. Throughout the year, the Ministry pursued a transportation agenda anchored on ...",
-   "publisher": "independent.ng",
-   "published": "2026-12-28T06:50:21Z"
-  },
-  {
-   "title": "CIRCLE Group: New Order for MILOS TOS at a European Intermodal Terminal",
-   "link": "https://maritime-executive.com/corporate/circle-group-new-order-for-milos-tos-at-a-european-intermodal-terminal",
-   "summary": "... intermodal logistics operator for the development and progressive commissioning of the proprietary MILOS® TOS platform at an intermodal terminal.",
-   "publisher": "maritime-executive.com",
-   "published": "2026-12-28T05:57:18Z"
-  },
-  {
-   "title": "Spokane Giving Machines not on pace to match last year's donations, organizers say | News",
-   "link": "https://www.kxly.com/news/spokane-giving-machines-not-on-pace-to-match-last-years-donations-organizers-say/article_756ef974-d7a2-4e7d-b9ef-b0375af5636d.html",
-   "summary": "Spokane Intermodal Center · Spokane, Washington · Spokane Valley · Church Of Jesus Christ Of Latter-day Saints · Spokane Valley Mall · Personal Hygiene ...",
-   "publisher": "kxly.com",
-   "published": "2026-12-28T05:18:34Z"
   }
  ],
  "Google Alert – IANA": [],
