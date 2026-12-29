@@ -40,6 +40,10 @@
   .sort { white-space: nowrap; display: inline-flex; align-items: center; gap: 8px; color: var(--ink); font-size: 14px; }
   .tag.tier { background: #fff; border: 1px solid var(--navy); color: var(--navy); font-weight: 600; }
   .tag.tier.low { border-color: var(--line); color: var(--muted); font-weight: 400; }
+  .labels-btn { font: inherit; font-size: 11.5px; padding: 1px 8px; border-radius: 999px; border: 1px dashed #8a9097; background: #fff; color: #4a4d50; cursor: pointer; }
+  .labels-btn:hover, .labels-btn[aria-expanded=true] { border-color: var(--navy); color: var(--navy); }
+  .link-labels { margin-top: 6px; padding: 6px 10px; border-left: 3px solid var(--line); font-size: 12.5px; color: var(--muted); }
+  .link-labels code { font: 12px ui-monospace, Menlo, Consolas, monospace; color: var(--ink); background: #eef1f4; border-radius: 4px; padding: 1px 6px; margin: 2px 0 2px 5px; display: inline-block; }
   .tag.outside { background: #f1e9f7; color: #5a2d82; font-weight: 600; }
   .toolbar .count { color: var(--muted); font-size: 13px; }
   h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--muted); margin: 22px 0 10px; }
@@ -216,6 +220,25 @@
     return `${fmtDay.format(d)}, ${fmtTime.format(d).toLowerCase()} ET`;
   };
 
+  // ---- original link labels: shown per story, only when its button is clicked ----
+  const openLabels = new Set();
+  function linkLabels(s) {
+    const labels = s.link_labels || [];
+    if (!labels.length) return [null, null];
+    const row = el('div', { class: 'link-labels', id: 'labels-' + s.id }, 'Link labels from past issues:', labels.map(l => el('code', { text: l })));
+    const btn = el('button', { type: 'button', class: 'labels-btn', 'aria-controls': row.id,
+      title: 'Labels used on links in past issues that fit this story. They don\u2019t affect the ranking.' });
+    const show = () => {
+      const open = openLabels.has(s.id);
+      row.hidden = !open;
+      btn.setAttribute('aria-expanded', open);
+      btn.textContent = `Link labels (${labels.length}) ${open ? '\u25be' : '\u25b8'}`;
+    };
+    btn.addEventListener('click', () => { openLabels.has(s.id) ? openLabels.delete(s.id) : openLabels.add(s.id); show(); });
+    show();
+    return [btn, row];
+  }
+
   function card(s) {
     const picked = !!state.picks[s.id];
     const isLead = state.lead === s.id;
@@ -239,6 +262,9 @@
       title: 'Most covered counts only official, trade press and major news outlets' }));
     if (data.outlet_tiers) tags.unshift(tierTag(s));
 
+    const [labelsBtn, labelsRow] = linkLabels(s);
+    if (labelsBtn) tags.push(labelsBtn);
+
     const also = s.also.length
       ? el('div', { class: 'also' }, 'Also covered by: ',
           s.also.map((a, i) => [i ? ', ' : '', el('a', { href: safeHref(a.link), target: '_blank', rel: 'noopener', text: a.source })]))
@@ -256,6 +282,7 @@
         el('a', { class: 'title', href: safeHref(s.link), target: '_blank', rel: 'noopener', text: s.title }),
         el('div', { class: 'meta' }, el('span', { class: 'src', text: s.source }), ' · ', when(s.published)),
         tags.length ? el('div', { class: 'tags' }, tags) : null,
+        labelsRow,
         el('p', { class: 'summary' + (s.summary ? '' : ' none'), text: s.summary || (s.link.includes('news.google.com') ? 'Google News doesn\u2019t include summaries. Open the story to read it.' : 'No summary available. Open the story to read it.') }),
         also),
       el('div', { class: 'controls' }, leadBtn, note));

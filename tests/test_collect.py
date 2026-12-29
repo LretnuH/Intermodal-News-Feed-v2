@@ -182,3 +182,9 @@ def test_story_carries_its_tier_and_coverage(run, tmp_path, monkeypatch):
 def test_authority_does_not_change_the_default_order(run, tmp_path, monkeypatch):
     out = _with_publishers(run, tmp_path, monkeypatch, [(MUSEUM, "FreightWaves"), (RATES, "MSN")])
     assert titles(out) == [RATES, MUSEUM]
+
+
+def test_story_carries_link_labels_without_changing_its_score(run):
+    [story] = run([("BNSF adds drayage service near Chicago", "")])["stories"]
+    assert {"BNSF", "Drayage", "Chicago"} <= set(story["link_labels"])
+    assert story["rank_score"] == 2 * story["impact_score"] + story["topic_score"]

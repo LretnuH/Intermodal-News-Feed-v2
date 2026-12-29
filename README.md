@@ -29,6 +29,9 @@ with its own page, so the original stays as the team knows it. What differs:
 - **Sort by** member impact (default), most covered, newest or reader interest.
   "Most covered" counts only Official, Trade press and Major news outlets, so
   copies of a press release don't inflate it. The sort applies within each section.
+- **Original link labels.** Each story's **Link labels** button shows the Real
+  Magnet labels from past issues that fit it. They're for reference and don't
+  affect the ranking. Edit the phrases under `link_labels` in `feeds.yaml`.
 - **Stories without a summary are no longer pushed to the bottom.**
 
 Everything below applies to both versions.

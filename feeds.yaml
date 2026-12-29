@@ -532,6 +532,137 @@ topics:
     weight: 1
     keywords: [infrastructure, grant, congress, senate, hearing, regulation, fmc, federal maritime commission, dot, legislation]
 
+# ---------------------------------------------------------------------------
+# Original link labels
+# ---------------------------------------------------------------------------
+# The labels used on links in past issues (Real Magnet), spelled as they were
+# there. Each story's "Link labels" button on the page shows the ones it
+# matches. They're for reference: they don't change scores, sorting or filters.
+# After each label are the phrases that put it on a story, matched like the
+# lists above (whole word, short capitals in exact case). A label with `needs`
+# also requires one of those words. Grouped by newsletter topic.
+link_labels:
+  # Canada & Mexico cross-border
+  Cross-border: [cross-border, border crossing, crossborder, border trade, mexican border, canadian border, laredo]
+  Canada: [canada, canadian, vancouver, prince rupert, montreal, toronto, halifax, ontario, british columbia, alberta, quebec]
+  Mexico: [mexico, mexican, laredo, monterrey, nuevo leon, manzanillo, lazaro cardenas]
+  # Trade policy & tariffs
+  Tariffs: [tariff, section 301, section 232, import duty, import duties, customs duties]
+  Multilateral: [trade deal, trade agreement, trade truce, free trade, trade pact, trade talks, trade war, WTO, world trade organization]
+  China: [china, chinese, beijing, shanghai]
+  USMCA: [USMCA, CUSMA, T-MEC]
+  Nearshoring: [nearshoring, nearshore, near-shoring, reshoring, onshoring, friendshoring]
+  # Class I & short line railroads
+  Rail: [rail, railroad, railway, railcar, locomotive, class i, freight train]
+  Union_Pacific: [union pacific, UP-NS, UP–NS, UP and NS, Union Pacific's]
+  BNSF: [BNSF]
+  Norfolk_Southern: [norfolk southern, UP-NS, UP–NS, UP and NS, NS]
+  CSX: [CSX]
+  CN: [CN, canadian national]
+  CPKC: [CPKC, canadian pacific kansas city]
+  Canadian_Pacific: [canadian pacific]
+  Shortlines: [short line, shortline, short-line, regional railroad, genesee & wyoming, watco, ASLRRA]
+  # Ports & marine terminals
+  Marine_Terminal: [marine terminal, container terminal, port terminal, terminal operator, APM terminals, ports america, SSA marine, terminal gate, gate fee, ingate]
+  Marine_Port: [port, seaport, port authority, seaport alliance]
+  Marine: [marine, maritime, ocean freight, ocean carrier, ocean shipping, containership, container ship, vessel]
+  PANYNJ: [PANYNJ, PANY/NJ, port of new york, port authority of new york, port newark, new york and new jersey, new york-new jersey, new york/new jersey]
+  POLB: [POLB, port of long beach, long beach port]
+  POLA: [POLA, port of los angeles, los angeles port, LA port]
+  Port_of_Baltimore: [port of baltimore, baltimore port, key bridge, seagirt]
+  Panama_Canal: [panama canal]
+  Suez: [suez]
+  Red_Sea: [red sea, houthi, bab el-mandeb, bab al-mandab]
+  Gulf: [gulf coast, gulf port, us gulf, gulf of mexico, gulf of america, port houston, port of houston, port of mobile, port of new orleans, port of galveston]
+  # Ocean carriers & shipping
+  Marine_SSL: [ocean carrier, shipping line, container line, steamship line, liner, blank sailing, ocean alliance, premier alliance, gemini, maersk, MSC, hapag-lloyd, cma cgm, COSCO, evergreen marine, yang ming, HMM, ZIM, ocean network express]
+  Maersk: [maersk]
+  MSC: [MSC, mediterranean shipping]
+  Hapag_Lloyd: [hapag-lloyd, hapag lloyd]
+  CMA_CGM: [cma cgm, cma-cgm]
+  Ship_Building: [shipbuilding, ship building, shipbuilder, shipyard, newbuild, newbuilding, ships act]
+  vessel_sharing: [vessel sharing, vessel-sharing, slot charter, ocean alliance, premier alliance, gemini cooperation, carrier alliance]
+  Trans_Pac: [transpacific, trans-pacific]
+  # Freight demand & economic indicators
+  Indicators: [economic indicator, freight index, cass freight, PMI, freight demand, freight volume, rail traffic, carload, intermodal volume, container volume, tonnage index, tender rejection, spot rate, freight rate, freight cost, economic growth, GDP, inflation]
+  Manufacturing: [manufacturing, manufacturer, factory, factories]
+  Imports: [import, importer, importing]
+  Exports: [export, exporter, exporting]
+  Retail: [retail, retailer, walmart, consumer spending]
+  Peak_season: [peak season, peak-season, holiday shipping]
+  Sales_Inventory_Ratio: [inventory-to-sales, inventories-to-sales, sales-to-inventory, inventory ratio, inventory level, retail inventories, business inventories]
+  Report: [new report, report finds, report shows, report says, annual report, market report, survey finds, according to a report, white paper]
+  data: [data shows, new data, data analytics, data sharing, data exchange, data standard, data breach, freight data]
+  # Intermodal providers, 3PLs & corporate strategy
+  3PL: [3PL, third-party logistics, logistics provider, freight forwarder, intermodal marketing company, IMC, hub group, c.h. robinson]
+  corp_strategy: [acquisition, acquire, acquires, restructuring, expansion, expands, strategy, strategic, divest, spin off, joint venture, partnership, layoff, bankruptcy, quarterly earnings, earnings]
+  M_A: [merger, merge, acquisition, acquire, acquires, acquired, takeover, buyout, divestiture, M&A]
+  JB_Hunt: [j.b. hunt, jb hunt, j.b.hunt, j. b. hunt]
+  Hub_Group: [hub group]
+  Knight_Swift: [knight-swift, knight swift]
+  CH_Robinson: [c.h. robinson, ch robinson, c. h. robinson]
+  Amazon: [amazon]
+  Ecommerce: [e-commerce, ecommerce, online shopping, online retail]
+  Warehousing: [warehouse, warehousing, distribution center, fulfillment center, industrial park, cold storage]
+  # Trucking, drayage & chassis
+  Motor_Carrier: [motor carrier, trucking, trucker, truck driver, trucking company, trucking firm, truckload, fleet owner, owner-operator, small carriers, schneider, werner, landstar, knight-swift]
+  Drayage: [drayage, dray, port trucker, port trucking, port truck]
+  Chassis: {phrases: [chassis], needs: [intermodal, container, drayage, port, terminal, trucking, TRAC, DCLI, flexi-van, equipment provider, pool]}
+  Truckload: [truckload, FTL, LTL]
+  Transloading: [transload, transloading, transloader, cross-dock]
+  Apointments: [appointment system, truck appointment, terminal appointment, trucker appointment, appointment fee]
+  Detention_demurrage: [detention, demurrage, per diem]
+  Truck_parking: [truck parking, truck stop]
+  FMCSA: [FMCSA, federal motor carrier safety administration]
+  Broker_liability: [broker liability, negligent hiring, negligent selection, montgomery v. caribe]
+  Freight_brokerage: [freight broker, freight brokerage, truck broker, property broker, brokerage]
+  # Labor & workforce
+  labor_agreements: [labor agreement, tentative agreement, union contract, labor contract, contract talks, contract negotiation, collective bargaining, strike, ratify, ratifies, rail union, dockworker, longshore, teamsters]
+  ILA: [ILA, international longshoremen]
+  AB5: [AB5, AB 5]
+  Misclassification: [misclassification, misclassified, independent contractor]
+  PRO_Act: [PRO act, protecting the right to organize]
+  Workforce_development: [workforce, apprenticeship, driver training, job training, driver shortage, recruiting]
+  # Technology, automation & AI
+  Technology: [technology, technologies, software, digital, digitalization, visibility platform, telematics, blockchain]
+  Innovation: [innovation, innovative, startup, pilot program, breakthrough]
+  Autonomous: [autonomous, self-driving, driverless, automated truck, automation]
+  ADS: [ADS, automated driving system]
+  AI: [AI, AI-powered, AI-generated, AI-driven, artificial intelligence, machine learning]
+  Google: {phrases: [google, waymo], needs: [AI, autonomous, self-driving, technology, cloud, truck, logistics]}
+  Multimodal: [multimodal, multi-modal]
+  # Sustainability, emissions & energy
+  Sustainability: [sustainability, sustainable, emission, zero-emission, decarbonization, decarbonize, carbon, greenhouse gas, climate, net zero, clean truck, clean energy, environmental]
+  Electrification: [electrification, electric truck, electric semi, battery-electric, electric vehicle, EV, charging station, electric locomotive]
+  Fuels: [diesel, fuel, fuel surcharge, biodiesel, renewable diesel, LNG, biofuel, natural gas]
+  Hydrogen: [hydrogen, fuel cell]
+  CARB: [CARB, california air resources board]
+  Tesla: [tesla]
+  # Security, risk & disruptions
+  Cargo_theft: [cargo theft, cargo crime, freight theft, stolen cargo, stolen freight, cargo thieves]
+  Fraud: [fraud, fraudulent, double brokering, double-brokering, chameleon carrier, identity theft]
+  Black_swan: [black swan, port strike, rail strike, bridge collapse, cyberattack, blockade, force majeure, supply chain disruption, supply chain crisis, freight crisis]
+  Weather: [weather, hurricane, winter storm, flooding, tornado, blizzard, snowstorm, tropical storm, drought]
+  Disaster_Relief: [disaster relief, emergency relief, emergency declaration, relief supplies, FEMA]
+  # Infrastructure, regulation & Congress
+  Infrastructure: [infrastructure, highway bill, surface transportation reauthorization, bridge replacement, grade separation, INFRA grant, CRISI, inland port]
+  government_affairs: [congress, senate, senator, lawmaker, legislation, legislative, white house, bipartisan, regulation, rulemaking, final rule, STB, surface transportation board]
+  FMC: [FMC, federal maritime commission]
+  Hearing: [senate hearing, house hearing, congressional hearing, hearing on, public hearing, testify, testifies, testimony]
+  Intermodal_Savings: [intermodal savings, intermodal savings index, truck-to-rail savings, savings over truck, savings over trucking]
+  # Regional
+  SoCal: [socal, southern california, los angeles, long beach, inland empire, san pedro bay]
+  California: [california, socal, los angeles, long beach, oakland, inland empire]
+  Southeast: [southeast, southeastern, georgia, savannah, atlanta, south carolina, north carolina, charleston, florida, jacksonville, alabama, tennessee]
+  Chicago: [chicago, joliet, elwood, chicagoland]
+  Midwest: [midwest, chicago, ohio, indiana, illinois, michigan, wisconsin, iowa, missouri, kansas city, minnesota]
+  Memphis: [memphis]
+  East_Coast: [east coast, new york, new jersey, savannah, charleston, norfolk, port of virginia, baltimore, philadelphia]
+  Northwest: [pacific northwest, northwest seaport alliance, seattle, tacoma, portland, puget sound]
+  Europe: [europe, european, EU, germany, rotterdam, antwerp, hamburg]
+  # Other
+  People: [names ceo, new ceo, names president, appointed, appoints, promoted, promotes, promotion, joins as, named director, steps down, step down, retires, to retire, takes over as, hall of fame, new director]
+
 sources:
   # Dedicated intermodal feeds: low volume, high relevance, so no keyword filter.
   - name: FreightWaves – Intermodal

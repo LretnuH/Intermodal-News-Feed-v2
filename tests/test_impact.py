@@ -237,3 +237,39 @@ def test_domestic_intermodal_counts_as_north_american(noise):
 ])
 def test_north_american_freight_terms_count_without_a_place(noise, title):
     assert noise.reason(title, "", "Some Site", north_america_only=True) is None
+
+
+# ---------- original link labels ----------
+
+from impact import LinkLabels  # noqa: E402
+
+LABELS = LinkLabels(CONFIG)
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Port of New York and New Jersey sets a volume record", {"PANYNJ", "Marine_Port"}),
+    ("Hapag-Lloyd and Maersk adjust Gemini network", {"Hapag_Lloyd", "Maersk", "Marine_SSL"}),
+    ("Union Pacific, Norfolk Southern refile merger application", {"Union_Pacific", "Norfolk_Southern", "M_A"}),
+    ("FMC to probe truck appointments, gate fees at SoCal ports", {"FMC", "Apointments", "SoCal", "Marine_Port"}),
+    ("Truckload spot rates climb as imports surge", {"Truckload", "Imports"}),
+])
+def test_link_labels_match_what_a_story_is_about(text, expected):
+    assert expected <= set(LABELS.found(text))
+
+
+@pytest.mark.parametrize("text,label", [
+    ("Rail volumes rise, China.org.cn reports", "CN"),
+    ("Railroad reports data on people movement", "Report"),
+    ("Railroad reports data on people movement", "People"),
+    ("Railroad reports data on people movement", "data"),
+    ("Story found through Google News", "Google"),
+    ("Terminal one adds ads to its website", "ADS"),
+])
+def test_generic_link_labels_do_not_match_ordinary_words(text, label):
+    assert label not in LABELS.found(text)
+
+
+def test_a_label_can_need_a_second_word():
+    labels = LinkLabels({"link_labels": {"Gulf": {"phrases": ["gulf"], "needs": ["port"]}, "CSX": ["CSX"]}})
+    assert labels.found("Gulf port reopens") == ["Gulf"]
+    assert labels.found("Gulf widens between CSX and union") == ["CSX"]

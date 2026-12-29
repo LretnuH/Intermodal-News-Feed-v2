@@ -148,3 +148,18 @@ class FreightSignal:
         if self.words is None:
             return True
         return _outlet(outlet) in self.outlets or _found(self.words, f"{title} {summary}")
+
+
+class LinkLabels:
+    """The link labels used on past issues in Real Magnet, matched to a story
+    by the phrases listed for each one. For reference only: no effect on scores."""
+
+    def __init__(self, config: dict):
+        self.labels = []
+        for name, rule in (config.get("link_labels") or {}).items():
+            rule = rule if isinstance(rule, dict) else {"phrases": rule}
+            self.labels.append((str(name), words_pattern(rule.get("phrases")), words_pattern(rule.get("needs"))))
+
+    def found(self, text: str) -> list[str]:
+        return [name for name, phrases, needs in self.labels
+                if _found(phrases, text) and (needs is None or _found(needs, text))]

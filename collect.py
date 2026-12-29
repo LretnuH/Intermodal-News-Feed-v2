@@ -26,7 +26,7 @@ import feedparser
 import requests
 import yaml
 
-from impact import NORTH_AMERICA_REASONS, FreightSignal, ImpactScorer, NoiseFilter
+from impact import NORTH_AMERICA_REASONS, FreightSignal, ImpactScorer, LinkLabels, NoiseFilter
 from outlets import OutletTiers
 
 ROOT = Path(__file__).resolve().parent
@@ -425,6 +425,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
     noise = NoiseFilter(config)
     freight = FreightSignal(config)
     tiers = OutletTiers(config)
+    link_labels = LinkLabels(config)
     impact_multiplier = float(settings.get("impact_multiplier", 2))
     exclude_domains = {d.lower().removeprefix("www.") for d in config.get("exclude_domains", [])}
 
@@ -599,6 +600,7 @@ def run(now: datetime, fixtures: Path | None) -> dict:
         impact = scorer.score(headlines, summaries)
         g["impact"], g["affects"], g["impact_score"] = impact.categories, impact.groups, impact.score
         g["rank_score"] = impact_multiplier * impact.score + g["topic_score"]
+        g["link_labels"] = link_labels.found(f"{headlines} {summaries}")
         # Source authority: a label, a filter and the "Most covered" sort on the
         # page. It has no part in rank_score.
         outlets = [(o["source"], o["link"]) for o in [g, *g["also"]]]
